@@ -1,0 +1,17 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Screenshots saved with the "s" key
+shot_*.png
+
+# Model weights: large and downloaded automatically by Ultralytics / CLIP.
+# (weights/clip/ViT-B-32.pt is ~354 MB, above GitHub's 100 MB file limit)
+weights/
+yolov8*.pt
+yolo11*.pt
+
+# A trained model of our own is meant to be kept: best.pt is NOT ignored.
+
+# Local tool settings (may hold personal paths)

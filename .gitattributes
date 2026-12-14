@@ -1,0 +1,2 @@
+# Keep the Linux/Mac launcher with LF line endings even when committed on Windows
+*.sh text eol=lf

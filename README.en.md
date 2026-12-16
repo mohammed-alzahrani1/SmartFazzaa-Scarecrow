@@ -89,7 +89,6 @@ YOLOE-26s uses `weights/yoloe-26s-seg.pt` and `weights/mobileclip2_b.ts`. YOLOv8
 | **Birds** | Sound and light only. A bird next to a confirmed baboon also gets sound and light while the baboon keeps its ladder (everything stops if a person or livestock appears). |
 | **Person** | No deterrent at all; the safety-stop message is shown. |
 | **Dog, horse, sheep, cow** | No deterrent for now (name only). Alone, they stop every deterrent. If a confirmed baboon is in view with them (or the baboon itself got one of these labels by mistake) the deterrents on the baboon go on (decision 2026-12-16); only a person stops everything. Assigning deterrents to them is future work. |
-| **Other animals** (wild boar, fox, ...) | Not supported yet. |
 
 - The sound is the only real element: a tone generated inside the program and played through the device speaker.
 - **Note: this sound is for testing only and is deliberately quiet, with a mute button** (the "Mute sound" button in the window, or the `m` key in the diagnostic window).

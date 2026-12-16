@@ -25,11 +25,8 @@ A live camera detection program for a hackathon project. It detects baboons, bir
 - The **Scene information** panel can be widened or narrowed by dragging the divider next to the picture (220 px to 60% of the width); the last width is kept in the local `ui_settings.json`. The panel and the start screen list the **supported animals**.
 - In demo scenes, **Person appears (simulated)** places a real licensed person photo (CC BY 2.0, credited under Sources and licenses) marked SIMULATED; the skip buttons are disabled while that person is shown or when the photo itself contains a person. **Stop** pauses the scene and says so over the picture. Class names and confidence are written on the picture in a readable size, in the interface language.
 - Both libraries have a **Try with the camera** button that opens the Camera tab.
-- The model menu now lists only the default model (owner request 2026-12-16). The other models are **hidden, not removed**: put `{"show_all_models": true}` in `ui_settings.json` next to the program to list them again.
+- The desktop uses one model: **YOLO26s pretrained on COCO + YOLO Round 2**. YOLO26s (ready-made Ultralytics, not trained by us; `training/overnight_20261216/assets/yolo26s.pt`) detects persons, birds and farm animals. Round 2 (`training/overnight_round2/training/weights/best.pt`) detects primates (baboons and monkeys). The two results are merged, and a bird/monkey filter drops a monkey detection at confidence 0.40 or below if a bird overlaps it at IoU 0.65 or higher, scores at least 0.55 and outscores the monkey by at least 0.15. On the 324 test images it matched 183/278 persons, 91/100 monkeys and 74/110 birds. Frame rate and camera behavior are not yet measured.
 - The top buttons switch Arabic/English and light/dark. The results panel shows the model, frame rate during continuous playback, simulated spray state and detection confidence. **Test results** shows the earlier offline YOLOE benchmark separately.
-- The desktop model menu offers **YOLOE-26s**, **YOLOv8s-Worldv2 + YOLOv8n**, and **YOLO Round 2** before you start a source. YOLO Round 2 uses the local checkpoint at `training/overnight_round2/training/weights/best.pt` and also labels camel and donkey, but both are out of project scope by the owner's decision (2026-12-16): we do not promise or measure them. The desktop now starts on **YOLO26s pretrained on COCO + YOLO Round 2** (owner decision 2026-12-16); if its local weights are missing it starts on YOLOE-26s. The command-line mode stays on YOLOE-26s.
-- Select **YOLOE + Round 2** to try the hybrid on a camera, image or video. It uses Round 2 for primates, YOLOE for general detections, and accepts person detections from either model. Camel and donkey are out of project scope and do not appear in the default option or in this hybrid.
-- New menu option: **YOLO26s pretrained on COCO + YOLO Round 2** (Arabic: YOLO26s مدرَّب مسبقاً على COCO + YOLO Round 2). It takes persons, birds and farm animals from the ready-made Ultralytics YOLO26s (not trained by us; weights at `training/overnight_20261216/assets/yolo26s.pt`) and primates from Round 2, with the same merge rule and bird/monkey filter as the YOLOE hybrid. On the 324 test images it matched 183/278 persons, 91/100 monkeys and 74/110 birds. Speed and camera behavior are not yet measured, and it is now the desktop's default model.
 - The hybrid filters out monkey detections at confidence 0.40 or below if a bird overlaps at IoU 0.65 or higher, scores at least 0.55, and outscores the monkey by at least 0.15.
 
 Run with the laptop camera or replay a local clip in the diagnostic window:
@@ -59,7 +56,7 @@ The pinned requirements target the CUDA setup. A CPU-only setup needs CPU-compat
 
 ## Model
 
-YOLOE-26s uses `weights/yoloe-26s-seg.pt` and `weights/mobileclip2_b.ts`. YOLOv8s-Worldv2 + YOLOv8n uses `yolov8s-worldv2.pt`, `yolov8n.pt`, and `weights/clip/ViT-B-32.pt`. Missing files disable processing for the selected option.
+Both weight files of the default model are included in this repository (about 20 MB each).
 
 ## On-screen statuses
 
@@ -143,7 +140,7 @@ Show a picture of a baboon (printed or on a phone) to the camera: a `baboon` box
 ## Saved versions
 - The baseline before improvement work is saved with the tag **`v1-baseline`** in a **private** GitHub repository named `SmartFazzaa`.
 - To go back to it: `git checkout v1-baseline` (look only).
-- Model weights, `.venv` and `weights/` are ignored. Obtain the YOLOE checkpoint and encoder listed in the project log when setting up a new machine. A clean install has not been tested.
+- The two weight files of the default model are included in the repository; `.venv` and other weights are ignored.
 
 ## Important project files
 

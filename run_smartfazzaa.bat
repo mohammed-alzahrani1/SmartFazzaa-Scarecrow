@@ -2,7 +2,7 @@
 setlocal
 cd /d "%~dp0" || exit /b 1
 if not exist ".venv\Scripts\python.exe" (
-    echo SmartFazzaa requires the project .venv. See README.en.md for setup.
+    echo SmartFazzaa requires the project .venv. See README.md for setup.
     pause
     exit /b 1
 )

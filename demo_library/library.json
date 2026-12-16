@@ -1,0 +1,1228 @@
+{
+ "version": 1,
+ "model": "YOLO26s (COCO) + Round 2",
+ "person_cutout": {
+  "file": "assets/person_cutout.jpg",
+  "credit": {
+   "source": "Flickr via Openverse",
+   "page": "https://www.flickr.com/photos/95329455@N02/10112070024",
+   "author": "simpleinsomnia",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "original": "https://live.staticflickr.com/7325/10112070024_d4c5eee4a9_b.jpg"
+  }
+ },
+ "items": [
+  {
+   "id": "monkey_01",
+   "kind": "photo",
+   "case": "monkey",
+   "file": "images/monkey_01.jpg",
+   "thumb": "thumbs/monkey_01.jpg",
+   "title": [
+    "قرد وحده",
+    "A monkey alone"
+   ],
+   "note": [
+    "الردع كامل: موجات ← صوت ← ضوء ← ماء ← بلاغ",
+    "Full ladder: ultrasonic → sound → light → water → alert"
+   ],
+   "credit": {
+    "source": "Flickr via Openverse",
+    "page": "https://www.flickr.com/photos/26811962@N05/9711919600",
+    "author": "Steve Wilson - over 10 million views Thanks !!",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "original": "https://live.staticflickr.com/3712/9711919600_8bf7dd9ce3_b.jpg"
+   },
+   "check": {
+    "expected": "monkey",
+    "confidence": 0.94,
+    "count": 1,
+    "wrong_classes": 0
+   }
+  },
+  {
+   "id": "monkey_01",
+   "kind": "video",
+   "case": "monkey",
+   "file": "videos/monkey_01.mp4",
+   "thumb": "thumbs/monkey_01_video.jpg",
+   "previews": [
+    "previews/monkey_01/00.jpg",
+    "previews/monkey_01/01.jpg",
+    "previews/monkey_01/02.jpg",
+    "previews/monkey_01/03.jpg",
+    "previews/monkey_01/04.jpg",
+    "previews/monkey_01/05.jpg",
+    "previews/monkey_01/06.jpg",
+    "previews/monkey_01/07.jpg",
+    "previews/monkey_01/08.jpg",
+    "previews/monkey_01/09.jpg",
+    "previews/monkey_01/10.jpg",
+    "previews/monkey_01/11.jpg",
+    "previews/monkey_01/12.jpg",
+    "previews/monkey_01/13.jpg",
+    "previews/monkey_01/14.jpg",
+    "previews/monkey_01/15.jpg"
+   ],
+   "duration": 8.5,
+   "title": [
+    "قرود · مقطع حقيقي · بابون الزيتون",
+    "Monkeys · real video · Olive baboon"
+   ],
+   "note": [
+    "الردع كامل: موجات ← صوت ← ضوء ← ماء ← بلاغ",
+    "Full ladder: ultrasonic → sound → light → water → alert"
+   ],
+   "credit": {
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Self_care.webm",
+    "author": "Patriciaa Awuor",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Self_care.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "check": {
+    "expected": "monkey",
+    "checked_frames": 52,
+    "good_share": 0.962,
+    "mean_confidence": 0.712
+   }
+  },
+  {
+   "id": "monkey_02",
+   "kind": "photo",
+   "case": "monkey",
+   "file": "images/monkey_02.jpg",
+   "thumb": "thumbs/monkey_02.jpg",
+   "title": [
+    "قرد وحده · قرد فرفت",
+    "A monkey alone · Vervet monkey"
+   ],
+   "note": [
+    "الردع كامل: موجات ← صوت ← ضوء ← ماء ← بلاغ",
+    "Full ladder: ultrasonic → sound → light → water → alert"
+   ],
+   "credit": {
+    "source": "Flickr via Openverse",
+    "page": "https://www.flickr.com/photos/64607715@N05/24926501021",
+    "author": "Rod Waddington",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "original": "https://live.staticflickr.com/1644/24926501021_005422d505_b.jpg"
+   },
+   "check": {
+    "expected": "monkey",
+    "confidence": 0.919,
+    "count": 1,
+    "wrong_classes": 0
+   }
+  },
+  {
+   "id": "monkey_02",
+   "kind": "video",
+   "case": "monkey",
+   "file": "videos/monkey_02.mp4",
+   "thumb": "thumbs/monkey_02_video.jpg",
+   "previews": [
+    "previews/monkey_02/00.jpg",
+    "previews/monkey_02/01.jpg",
+    "previews/monkey_02/02.jpg",
+    "previews/monkey_02/03.jpg",
+    "previews/monkey_02/04.jpg",
+    "previews/monkey_02/05.jpg",
+    "previews/monkey_02/06.jpg",
+    "previews/monkey_02/07.jpg",
+    "previews/monkey_02/08.jpg",
+    "previews/monkey_02/09.jpg",
+    "previews/monkey_02/10.jpg",
+    "previews/monkey_02/11.jpg",
+    "previews/monkey_02/12.jpg",
+    "previews/monkey_02/13.jpg",
+    "previews/monkey_02/14.jpg",
+    "previews/monkey_02/15.jpg"
+   ],
+   "duration": 5.8,
+   "title": [
+    "قرود · مقطع حقيقي",
+    "Monkeys · real video"
+   ],
+   "note": [
+    "الردع كامل: موجات ← صوت ← ضوء ← ماء ← بلاغ",
+    "Full ladder: ultrasonic → sound → light → water → alert"
+   ],
+   "credit": {
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Baby_monkey_eating.webm",
+    "author": "Free Videos",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Baby_monkey_eating.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "check": {
+    "expected": "monkey",
+    "checked_frames": 37,
+    "good_share": 0.865,
+    "mean_confidence": 0.674
+   }
+  },
+  {
+   "id": "monkey_03",
+   "kind": "photo",
+   "case": "monkey",
+   "file": "images/monkey_03.jpg",
+   "thumb": "thumbs/monkey_03.jpg",
+   "title": [
+    "قرد وحده · بابون",
+    "A monkey alone · Baboon"
+   ],
+   "note": [
+    "الردع كامل: موجات ← صوت ← ضوء ← ماء ← بلاغ",
+    "Full ladder: ultrasonic → sound → light → water → alert"
+   ],
+   "credit": {
+    "source": "Flickr via Openverse",
+    "page": "https://www.flickr.com/photos/21186555@N07/51738862896",
+    "author": ". Ray in Manila",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "original": "https://live.staticflickr.com/65535/51738862896_588ce44fee_b.jpg"
+   },
+   "check": {
+    "expected": "monkey",
+    "confidence": 0.91,
+    "count": 1,
+    "wrong_classes": 0
+   }
+  },
+  {
+   "id": "monkey_03",
+   "kind": "video",
+   "case": "monkey",
+   "file": "videos/monkey_03.mp4",
+   "thumb": "thumbs/monkey_03_video.jpg",
+   "previews": [
+    "previews/monkey_03/00.jpg",
+    "previews/monkey_03/01.jpg",
+    "previews/monkey_03/02.jpg",
+    "previews/monkey_03/03.jpg",
+    "previews/monkey_03/04.jpg",
+    "previews/monkey_03/05.jpg",
+    "previews/monkey_03/06.jpg",
+    "previews/monkey_03/07.jpg",
+    "previews/monkey_03/08.jpg",
+    "previews/monkey_03/09.jpg",
+    "previews/monkey_03/10.jpg",
+    "previews/monkey_03/11.jpg",
+    "previews/monkey_03/12.jpg",
+    "previews/monkey_03/13.jpg",
+    "previews/monkey_03/14.jpg",
+    "previews/monkey_03/15.jpg"
+   ],
+   "duration": 10.5,
+   "title": [
+    "قرود · مقطع حقيقي · بابون الزيتون",
+    "Monkeys · real video · Olive baboon"
+   ],
+   "note": [
+    "الردع كامل: موجات ← صوت ← ضوء ← ماء ← بلاغ",
+    "Full ladder: ultrasonic → sound → light → water → alert"
+   ],
+   "credit": {
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:A_yawning_Baboon.webm",
+    "author": "Patriciaa Awuor",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/18/A_yawning_Baboon.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "check": {
+    "expected": "monkey",
+    "checked_frames": 64,
+    "good_share": 0.859,
+    "mean_confidence": 0.618
+   }
+  },
+  {
+   "id": "monkey_04",
+   "kind": "photo",
+   "case": "monkey",
+   "file": "images/monkey_04.jpg",
+   "thumb": "thumbs/monkey_04.jpg",
+   "title": [
+    "قرد وحده · بابون",
+    "A monkey alone · Baboon"
+   ],
+   "note": [
+    "الردع كامل: موجات ← صوت ← ضوء ← ماء ← بلاغ",
+    "Full ladder: ultrasonic → sound → light → water → alert"
+   ],
+   "credit": {
+    "source": "Flickr via Openverse",
+    "page": "https://www.flickr.com/photos/61533954@N00/8419940399",
+    "author": "Dimitry B",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "original": "https://live.staticflickr.com/8353/8419940399_b5834494b1_b.jpg"
+   },
+   "check": {
+    "expected": "monkey",
+    "confidence": 0.903,
+    "count": 1,
+    "wrong_classes": 0
+   }
+  },
+  {
+   "id": "monkey_05",
+   "kind": "photo",
+   "case": "monkey",
+   "file": "images/monkey_05.jpg",
+   "thumb": "thumbs/monkey_05.jpg",
+   "title": [
+    "قرد وحده · قرد فرفت",
+    "A monkey alone · Vervet monkey"
+   ],
+   "note": [
+    "الردع كامل: موجات ← صوت ← ضوء ← ماء ← بلاغ",
+    "Full ladder: ultrasonic → sound → light → water → alert"
+   ],
+   "credit": {
+    "source": "Flickr via Openverse",
+    "page": "https://www.flickr.com/photos/64607715@N05/15144577243",
+    "author": "Rod Waddington",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "original": "https://live.staticflickr.com/7532/15144577243_dfa2451b6b_b.jpg"
+   },
+   "check": {
+    "expected": "monkey",
+    "confidence": 0.903,
+    "count": 1,
+    "wrong_classes": 0
+   }
+  },
+  {
+   "id": "monkey_05",
+   "kind": "video",
+   "case": "monkey",
+   "file": "videos/monkey_05.mp4",
+   "thumb": "thumbs/monkey_05_video.jpg",
+   "previews": [
+    "previews/monkey_05/00.jpg",
+    "previews/monkey_05/01.jpg",
+    "previews/monkey_05/02.jpg",
+    "previews/monkey_05/03.jpg",
+    "previews/monkey_05/04.jpg",
+    "previews/monkey_05/05.jpg",
+    "previews/monkey_05/06.jpg",
+    "previews/monkey_05/07.jpg",
+    "previews/monkey_05/08.jpg",
+    "previews/monkey_05/09.jpg",
+    "previews/monkey_05/10.jpg",
+    "previews/monkey_05/11.jpg",
+    "previews/monkey_05/12.jpg",
+    "previews/monkey_05/13.jpg",
+    "previews/monkey_05/14.jpg",
+    "previews/monkey_05/15.jpg"
+   ],
+   "duration": 11.9,
+   "title": [
+    "قرود · مقطع حقيقي",
+    "Monkeys · real video"
+   ],
+   "note": [
+    "الردع كامل: موجات ← صوت ← ضوء ← ماء ← بلاغ",
+    "Full ladder: ultrasonic → sound → light → water → alert"
+   ],
+   "credit": {
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Dusky_leaf_monkey,_Trachypithecus_obscurus_-_Kaeng_Krachan_National_Park.webm",
+    "author": "Rushenb",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/14/Dusky_leaf_monkey%2C_Trachypithecus_obscurus_-_Kaeng_Krachan_National_Park.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "check": {
+    "expected": "monkey",
+    "checked_frames": 72,
+    "good_share": 0.958,
+    "mean_confidence": 0.807
+   }
+  },
+  {
+   "id": "monkey_06",
+   "kind": "photo",
+   "case": "monkey",
+   "file": "images/monkey_06.jpg",
+   "thumb": "thumbs/monkey_06.jpg",
+   "title": [
+    "قرد وحده · مكاك",
+    "A monkey alone · Macaque"
+   ],
+   "note": [
+    "الردع كامل: موجات ← صوت ← ضوء ← ماء ← بلاغ",
+    "Full ladder: ultrasonic → sound → light → water → alert"
+   ],
+   "credit": {
+    "source": "Flickr via Openverse",
+    "page": "https://www.flickr.com/photos/50931380@N00/333862782",
+    "author": "mape_s",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "original": "https://live.staticflickr.com/140/333862782_05051c7177_b.jpg"
+   },
+   "check": {
+    "expected": "monkey",
+    "confidence": 0.891,
+    "count": 1,
+    "wrong_classes": 0
+   }
+  },
+  {
+   "id": "story_monkeys_leave_and_return",
+   "kind": "video",
+   "case": "monkey",
+   "file": "videos/story_monkeys_leave_and_return.mp4",
+   "thumb": "thumbs/story_monkeys_leave_and_return.jpg",
+   "previews": [
+    "previews/story_monkeys_leave_and_return/00.jpg",
+    "previews/story_monkeys_leave_and_return/01.jpg",
+    "previews/story_monkeys_leave_and_return/02.jpg",
+    "previews/story_monkeys_leave_and_return/03.jpg",
+    "previews/story_monkeys_leave_and_return/04.jpg",
+    "previews/story_monkeys_leave_and_return/05.jpg",
+    "previews/story_monkeys_leave_and_return/06.jpg",
+    "previews/story_monkeys_leave_and_return/07.jpg",
+    "previews/story_monkeys_leave_and_return/08.jpg",
+    "previews/story_monkeys_leave_and_return/09.jpg",
+    "previews/story_monkeys_leave_and_return/10.jpg",
+    "previews/story_monkeys_leave_and_return/11.jpg",
+    "previews/story_monkeys_leave_and_return/12.jpg",
+    "previews/story_monkeys_leave_and_return/13.jpg",
+    "previews/story_monkeys_leave_and_return/14.jpg",
+    "previews/story_monkeys_leave_and_return/15.jpg"
+   ],
+   "duration": 28.0,
+   "title": [
+    "القصة كاملة: القرود تجي، تروح، ترجع (صور متحركة)",
+    "Full story: monkeys arrive, leave, return (animated photos)"
+   ],
+   "note": [
+    "سلّم الردع ← رسالة الإبعاد ← عودة = كل الردع معاً (صور متحركة)",
+    "Ladder → driven away → return gets everything at once (animated photos)"
+   ],
+   "credit": {
+    "source": "Built from two library photos",
+    "page": "https://commons.wikimedia.org/wiki/File:Papio_hamadryas_453451787.jpg + https://www.flickr.com/photos/9763931@N04/6997659804",
+    "author": "H01 + Lee Cannon",
+    "license": "CC BY 4.0 + CC BY-SA 2.0",
+    "parts": [
+     {
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Papio_hamadryas_453451787.jpg",
+      "author": "H01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Papio_hamadryas_453451787.jpg/1280px-Papio_hamadryas_453451787.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+     },
+     {
+      "source": "Flickr via Openverse",
+      "page": "https://www.flickr.com/photos/9763931@N04/6997659804",
+      "author": "Lee Cannon",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "original": "https://live.staticflickr.com/7068/6997659804_b53b10a409_b.jpg"
+     }
+    ]
+   },
+   "check": {
+    "expected": "monkey / empty / monkey",
+    "checked_frames": 175,
+    "good_share": 1.0
+   },
+   "animated_from": [
+    "images/monkey_group_01.jpg",
+    "images/empty_01.jpg"
+   ]
+  },
+  {
+   "id": "monkey_group_01",
+   "kind": "photo",
+   "case": "monkey_group",
+   "file": "images/monkey_group_01.jpg",
+   "thumb": "thumbs/monkey_group_01.jpg",
+   "title": [
+    "مجموعة قرود · بابون هامادريا",
+    "A group of monkeys · Hamadryas baboon"
+   ],
+   "note": [
+    "رشاش لكل قرد، والردع للمجموعة كلها",
+    "One sprayer per monkey, one ladder for the group"
+   ],
+   "credit": {
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Papio_hamadryas_453451787.jpg",
+    "author": "H01",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Papio_hamadryas_453451787.jpg/1280px-Papio_hamadryas_453451787.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   "check": {
+    "expected": "monkey_group",
+    "confidence": 0.841,
+    "count": 2,
+    "wrong_classes": 0
+   }
+  },
+  {
+   "id": "monkey_group_animated_1",
+   "kind": "video",
+   "case": "monkey_group",
+   "file": "videos/monkey_group_animated_1.mp4",
+   "thumb": "thumbs/monkey_group_animated_1.jpg",
+   "previews": [
+    "previews/monkey_group_animated_1/00.jpg",
+    "previews/monkey_group_animated_1/01.jpg",
+    "previews/monkey_group_animated_1/02.jpg",
+    "previews/monkey_group_animated_1/03.jpg",
+    "previews/monkey_group_animated_1/04.jpg",
+    "previews/monkey_group_animated_1/05.jpg",
+    "previews/monkey_group_animated_1/06.jpg",
+    "previews/monkey_group_animated_1/07.jpg",
+    "previews/monkey_group_animated_1/08.jpg",
+    "previews/monkey_group_animated_1/09.jpg",
+    "previews/monkey_group_animated_1/10.jpg",
+    "previews/monkey_group_animated_1/11.jpg",
+    "previews/monkey_group_animated_1/12.jpg",
+    "previews/monkey_group_animated_1/13.jpg",
+    "previews/monkey_group_animated_1/14.jpg",
+    "previews/monkey_group_animated_1/15.jpg"
+   ],
+   "duration": 10.0,
+   "title": [
+    "مجموعة قرود · بابون هامادريا (صورة متحركة)",
+    "A group of monkeys · Hamadryas baboon (animated photo)"
+   ],
+   "note": [
+    "رشاش لكل قرد، والردع للمجموعة كلها",
+    "One sprayer per monkey, one ladder for the group"
+   ],
+   "credit": {
+    "source": "Wikimedia Commons",
+    "page": "https://commons.wikimedia.org/wiki/File:Papio_hamadryas_453451787.jpg",
+    "author": "H01",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Papio_hamadryas_453451787.jpg/1280px-Papio_hamadryas_453451787.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   "check": {
+    "expected": "monkey_group",
+    "checked_frames": 63,
+    "good_share": 1.0,
+    "mean_confidence": 0.829
+   },
+   "animated_from": "images/monkey_group_01.jpg"
+  },
+  {
+   "id": "bird_01",
+   "kind": "photo",
+   "case": "bird",
+   "file": "images/bird_01.jpg",
+   "thumb": "thumbs/bird_01.jpg",
+   "title": [
+    "طير",
+    "A bird"
+   ],
+   "note": [
+    "صوت + ضوء فقط",
+    "Sound + light only"
+   ],
+   "credit": {
+    "source": "Flickr via Openverse",
+    "page": "https://www.flickr.com/photos/11152520@N03/1524248780",
+    "author": "Danny Chapman",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "original": "https://live.staticflickr.com/2349/1524248780_394e0e6cdf_b.jpg"
+   },
+   "check": {
+    "expected": "bird",
+    "confidence": 0.963,
+    "count": 1,
+    "wrong_classes": 0
+   }
+  },
+  {
+   "id": "bird_02",
+   "kind": "photo",
+   "case": "bird",
+   "file": "images/bird_02.jpg",
+   "thumb": "thumbs/bird_02.jpg",
+   "title": [
+    "طير",
+    "A bird"
+   ],
+   "note": [
+    "صوت + ضوء فقط",
+    "Sound + light only"
+   ],
+   "credit": {
+    "source": "Flickr via Openverse",
+    "page": "https://www.flickr.com/photos/43145783@N00/3096851325",
+    "author": "foxypar4",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "original": "https://live.staticflickr.com/3232/3096851325_2d37413345_b.jpg"
+   },
+   "check": {
+    "expected": "bird",
+    "confidence": 0.959,
+    "count": 1,
+    "wrong_classes": 0
+   }
+  },
+  {
+   "id": "bird_03",
+   "kind": "photo",
+   "case": "bird",
+   "file": "images/bird_03.jpg",
+   "thumb": "thumbs/bird_03.jpg",
+   "title": [
+    "طير",
+    "A bird"
+   ],
+   "note": [
+    "صوت + ضوء فقط",
+    "Sound + light only"
+   ],
+   "credit": {
+    "source": "Flickr via Openverse",
+    "page": "https://www.flickr.com/photos/132033298@N04/20159235115",
+    "author": "Charles Patrick Ewing",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "original": "https://live.staticflickr.com/535/20159235115_68fbfdeaa9_b.jpg"
+   },
+   "check": {
+    "expected": "bird",
+    "confidence": 0.949,
+    "count": 1,
+    "wrong_classes": 0
+   }
+  },
+  {
+   "id": "bird_animated_1",
+   "kind": "video",
+   "case": "bird",
+   "file": "videos/bird_animated_1.mp4",
+   "thumb": "thumbs/bird_animated_1.jpg",
+   "previews": [
+    "previews/bird_animated_1/00.jpg",
+    "previews/bird_animated_1/01.jpg",
+    "previews/bird_animated_1/02.jpg",
+    "previews/bird_animated_1/03.jpg",
+    "previews/bird_animated_1/04.jpg",
+    "previews/bird_animated_1/05.jpg",
+    "previews/bird_animated_1/06.jpg",
+    "previews/bird_animated_1/07.jpg",
+    "previews/bird_animated_1/08.jpg",
+    "previews/bird_animated_1/09.jpg",
+    "previews/bird_animated_1/10.jpg",
+    "previews/bird_animated_1/11.jpg",
+    "previews/bird_animated_1/12.jpg",
+    "previews/bird_animated_1/13.jpg",
+    "previews/bird_animated_1/14.jpg",
+    "previews/bird_animated_1/15.jpg"
+   ],
+   "duration": 10.0,
+   "title": [
+    "طير (صورة متحركة)",
+    "A bird (animated photo)"
+   ],
+   "note": [
+    "صوت + ضوء فقط",
+    "Sound + light only"
+   ],
+   "credit": {
+    "source": "Flickr via Openverse",
+    "page": "https://www.flickr.com/photos/11152520@N03/1524248780",
+    "author": "Danny Chapman",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "original": "https://live.staticflickr.com/2349/1524248780_394e0e6cdf_b.jpg"
+   },
+   "check": {
+    "expected": "bird",
+    "checked_frames": 63,
+    "good_share": 1.0,
+    "mean_confidence": 0.964
+   },
+   "animated_from": "images/bird_01.jpg"
+  },
+  {
+   "id": "person_01",
+   "kind": "photo",
+   "case": "person",
+   "file": "images/person_01.jpg",
+   "thumb": "thumbs/person_01.jpg",
+   "title": [
+    "إنسان",
+    "A person"
+   ],
+   "note": [
+    "إيقاف أمني فوري",
+    "Instant safety stop"
+   ],
+   "credit": {
+    "source": "Flickr via Openverse",
+    "page": "https://www.flickr.com/photos/36766427@N05/5719031446",
+    "author": "philhearing",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "original": "https://live.staticflickr.com/3005/5719031446_de9d776d49_b.jpg"
+   },
+   "check": {
+    "expected": "person",
+    "confidence": 0.958,
+    "count": 1,
+    "wrong_classes": 0
+   }
+  },
+  {
+   "id": "person_02",
+   "kind": "photo",
+   "case": "person",
+   "file": "images/person_02.jpg",
+   "thumb": "thumbs/person_02.jpg",
+   "title": [
+    "إنسان",
+    "A person"
+   ],
+   "note": [
+    "إيقاف أمني فوري",
+    "Instant safety stop"
+   ],
+   "credit": {
+    "source": "Flickr via Openverse",
+    "page": "https://www.flickr.com/photos/95329455@N02/10112070024",
+    "author": "simpleinsomnia",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "original": "https://live.staticflickr.com/7325/10112070024_d4c5eee4a9_b.jpg"
+   },
+   "check": {
+    "expected": "person",
+    "confidence": 0.937,
+    "count": 1,
+    "wrong_classes": 0
+   }
+  },
+  {
+   "id": "person_animated_1",
+   "kind": "video",
+   "case": "person",
+   "file": "videos/person_animated_1.mp4",
+   "thumb": "thumbs/person_animated_1.jpg",
+   "previews": [
+    "previews/person_animated_1/00.jpg",
+    "previews/person_animated_1/01.jpg",
+    "previews/person_animated_1/02.jpg",
+    "previews/person_animated_1/03.jpg",
+    "previews/person_animated_1/04.jpg",
+    "previews/person_animated_1/05.jpg",
+    "previews/person_animated_1/06.jpg",
+    "previews/person_animated_1/07.jpg",
+    "previews/person_animated_1/08.jpg",
+    "previews/person_animated_1/09.jpg",
+    "previews/person_animated_1/10.jpg",
+    "previews/person_animated_1/11.jpg",
+    "previews/person_animated_1/12.jpg",
+    "previews/person_animated_1/13.jpg",
+    "previews/person_animated_1/14.jpg",
+    "previews/person_animated_1/15.jpg"
+   ],
+   "duration": 10.0,
+   "title": [
+    "إنسان (صورة متحركة)",
+    "A person (animated photo)"
+   ],
+   "note": [
+    "إيقاف أمني فوري",
+    "Instant safety stop"
+   ],
+   "credit": {
+    "source": "Flickr via Openverse",
+    "page": "https://www.flickr.com/photos/36766427@N05/5719031446",
+    "author": "philhearing",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "original": "https://live.staticflickr.com/3005/5719031446_de9d776d49_b.jpg"
+   },
+   "check": {
+    "expected": "person",
+    "checked_frames": 63,
+    "good_share": 1.0,
+    "mean_confidence": 0.958
+   },
+   "animated_from": "images/person_01.jpg"
+  },
+  {
+   "id": "sheep_01",
+   "kind": "photo",
+   "case": "sheep",
+   "file": "images/sheep_01.jpg",
+   "thumb": "thumbs/sheep_01.jpg",
+   "title": [
+    "غنم",
+    "Sheep"
+   ],
+   "note": [
+    "يُعرض الاسم فقط، بدون ردع",
+    "Name only, no deterrent"
+   ],
+   "credit": {
+    "source": "Flickr via Openverse",
+    "page": "https://www.flickr.com/photos/35395389@N00/477334244",
+    "author": "DavidMartynHunt",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "original": "https://live.staticflickr.com/188/477334244_fb34fe6b5a_b.jpg"
+   },
+   "check": {
+    "expected": "sheep",
+    "confidence": 0.97,
+    "count": 1,
+    "wrong_classes": 0
+   }
+  },
+  {
+   "id": "sheep_02",
+   "kind": "photo",
+   "case": "sheep",
+   "file": "images/sheep_02.jpg",
+   "thumb": "thumbs/sheep_02.jpg",
+   "title": [
+    "غنم",
+    "Sheep"
+   ],
+   "note": [
+    "يُعرض الاسم فقط، بدون ردع",
+    "Name only, no deterrent"
+   ],
+   "credit": {
+    "source": "Flickr via Openverse",
+    "page": "https://www.flickr.com/photos/93416311@N00/5853612131",
+    "author": "Tim Green aka atoach",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "original": "https://live.staticflickr.com/2713/5853612131_6a676608e2_b.jpg"
+   },
+   "check": {
+    "expected": "sheep",
+    "confidence": 0.963,
+    "count": 1,
+    "wrong_classes": 0
+   }
+  },
+  {
+   "id": "sheep_animated_1",
+   "kind": "video",
+   "case": "sheep",
+   "file": "videos/sheep_animated_1.mp4",
+   "thumb": "thumbs/sheep_animated_1.jpg",
+   "previews": [
+    "previews/sheep_animated_1/00.jpg",
+    "previews/sheep_animated_1/01.jpg",
+    "previews/sheep_animated_1/02.jpg",
+    "previews/sheep_animated_1/03.jpg",
+    "previews/sheep_animated_1/04.jpg",
+    "previews/sheep_animated_1/05.jpg",
+    "previews/sheep_animated_1/06.jpg",
+    "previews/sheep_animated_1/07.jpg",
+    "previews/sheep_animated_1/08.jpg",
+    "previews/sheep_animated_1/09.jpg",
+    "previews/sheep_animated_1/10.jpg",
+    "previews/sheep_animated_1/11.jpg",
+    "previews/sheep_animated_1/12.jpg",
+    "previews/sheep_animated_1/13.jpg",
+    "previews/sheep_animated_1/14.jpg",
+    "previews/sheep_animated_1/15.jpg"
+   ],
+   "duration": 10.0,
+   "title": [
+    "غنم (صورة متحركة)",
+    "Sheep (animated photo)"
+   ],
+   "note": [
+    "يُعرض الاسم فقط، بدون ردع",
+    "Name only, no deterrent"
+   ],
+   "credit": {
+    "source": "Flickr via Openverse",
+    "page": "https://www.flickr.com/photos/35395389@N00/477334244",
+    "author": "DavidMartynHunt",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "original": "https://live.staticflickr.com/188/477334244_fb34fe6b5a_b.jpg"
+   },
+   "check": {
+    "expected": "sheep",
+    "checked_frames": 63,
+    "good_share": 1.0,
+    "mean_confidence": 0.971
+   },
+   "animated_from": "images/sheep_01.jpg"
+  },
+  {
+   "id": "cow_01",
+   "kind": "photo",
+   "case": "cow",
+   "file": "images/cow_01.jpg",
+   "thumb": "thumbs/cow_01.jpg",
+   "title": [
+    "أبقار",
+    "Cattle"
+   ],
+   "note": [
+    "يُعرض الاسم فقط، بدون ردع",
+    "Name only, no deterrent"
+   ],
+   "credit": {
+    "source": "Flickr via Openverse",
+    "page": "https://www.flickr.com/photos/48899830@N00/1028800171",
+    "author": "macchi",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "original": "https://live.staticflickr.com/1112/1028800171_70a0970596_b.jpg"
+   },
+   "check": {
+    "expected": "cow",
+    "confidence": 0.974,
+    "count": 1,
+    "wrong_classes": 0
+   }
+  },
+  {
+   "id": "cow_02",
+   "kind": "photo",
+   "case": "cow",
+   "file": "images/cow_02.jpg",
+   "thumb": "thumbs/cow_02.jpg",
+   "title": [
+    "أبقار",
+    "Cattle"
+   ],
+   "note": [
+    "يُعرض الاسم فقط، بدون ردع",
+    "Name only, no deterrent"
+   ],
+   "credit": {
+    "source": "Flickr via Openverse",
+    "page": "https://www.flickr.com/photos/19935963@N00/305771150",
+    "author": "timo_w2s",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "original": "https://live.staticflickr.com/114/305771150_bc88180595_b.jpg"
+   },
+   "check": {
+    "expected": "cow",
+    "confidence": 0.969,
+    "count": 1,
+    "wrong_classes": 0
+   }
+  },
+  {
+   "id": "cow_animated_1",
+   "kind": "video",
+   "case": "cow",
+   "file": "videos/cow_animated_1.mp4",
+   "thumb": "thumbs/cow_animated_1.jpg",
+   "previews": [
+    "previews/cow_animated_1/00.jpg",
+    "previews/cow_animated_1/01.jpg",
+    "previews/cow_animated_1/02.jpg",
+    "previews/cow_animated_1/03.jpg",
+    "previews/cow_animated_1/04.jpg",
+    "previews/cow_animated_1/05.jpg",
+    "previews/cow_animated_1/06.jpg",
+    "previews/cow_animated_1/07.jpg",
+    "previews/cow_animated_1/08.jpg",
+    "previews/cow_animated_1/09.jpg",
+    "previews/cow_animated_1/10.jpg",
+    "previews/cow_animated_1/11.jpg",
+    "previews/cow_animated_1/12.jpg",
+    "previews/cow_animated_1/13.jpg",
+    "previews/cow_animated_1/14.jpg",
+    "previews/cow_animated_1/15.jpg"
+   ],
+   "duration": 10.0,
+   "title": [
+    "أبقار (صورة متحركة)",
+    "Cattle (animated photo)"
+   ],
+   "note": [
+    "يُعرض الاسم فقط، بدون ردع",
+    "Name only, no deterrent"
+   ],
+   "credit": {
+    "source": "Flickr via Openverse",
+    "page": "https://www.flickr.com/photos/48899830@N00/1028800171",
+    "author": "macchi",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "original": "https://live.staticflickr.com/1112/1028800171_70a0970596_b.jpg"
+   },
+   "check": {
+    "expected": "cow",
+    "checked_frames": 63,
+    "good_share": 1.0,
+    "mean_confidence": 0.972
+   },
+   "animated_from": "images/cow_01.jpg"
+  },
+  {
+   "id": "horse_01",
+   "kind": "photo",
+   "case": "horse",
+   "file": "images/horse_01.jpg",
+   "thumb": "thumbs/horse_01.jpg",
+   "title": [
+    "حصان",
+    "A horse"
+   ],
+   "note": [
+    "يُعرض الاسم فقط، بدون ردع",
+    "Name only, no deterrent"
+   ],
+   "credit": {
+    "source": "Flickr via Openverse",
+    "page": "https://www.flickr.com/photos/105677693@N05/10409891834",
+    "author": "freestock-by-melissasundman",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "original": "https://live.staticflickr.com/5544/10409891834_f03b2092c7_b.jpg"
+   },
+   "check": {
+    "expected": "horse",
+    "confidence": 0.956,
+    "count": 1,
+    "wrong_classes": 0
+   }
+  },
+  {
+   "id": "horse_02",
+   "kind": "photo",
+   "case": "horse",
+   "file": "images/horse_02.jpg",
+   "thumb": "thumbs/horse_02.jpg",
+   "title": [
+    "حصان",
+    "A horse"
+   ],
+   "note": [
+    "يُعرض الاسم فقط، بدون ردع",
+    "Name only, no deterrent"
+   ],
+   "credit": {
+    "source": "Flickr via Openverse",
+    "page": "https://www.flickr.com/photos/25015656@N06/8360643511",
+    "author": "Khaldaa «KWS»",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "original": "https://live.staticflickr.com/8327/8360643511_d1bf6d6ff6.jpg"
+   },
+   "check": {
+    "expected": "horse",
+    "confidence": 0.954,
+    "count": 1,
+    "wrong_classes": 0
+   }
+  },
+  {
+   "id": "horse_animated_1",
+   "kind": "video",
+   "case": "horse",
+   "file": "videos/horse_animated_1.mp4",
+   "thumb": "thumbs/horse_animated_1.jpg",
+   "previews": [
+    "previews/horse_animated_1/00.jpg",
+    "previews/horse_animated_1/01.jpg",
+    "previews/horse_animated_1/02.jpg",
+    "previews/horse_animated_1/03.jpg",
+    "previews/horse_animated_1/04.jpg",
+    "previews/horse_animated_1/05.jpg",
+    "previews/horse_animated_1/06.jpg",
+    "previews/horse_animated_1/07.jpg",
+    "previews/horse_animated_1/08.jpg",
+    "previews/horse_animated_1/09.jpg",
+    "previews/horse_animated_1/10.jpg",
+    "previews/horse_animated_1/11.jpg",
+    "previews/horse_animated_1/12.jpg",
+    "previews/horse_animated_1/13.jpg",
+    "previews/horse_animated_1/14.jpg",
+    "previews/horse_animated_1/15.jpg"
+   ],
+   "duration": 10.0,
+   "title": [
+    "حصان (صورة متحركة)",
+    "A horse (animated photo)"
+   ],
+   "note": [
+    "يُعرض الاسم فقط، بدون ردع",
+    "Name only, no deterrent"
+   ],
+   "credit": {
+    "source": "Flickr via Openverse",
+    "page": "https://www.flickr.com/photos/105677693@N05/10409891834",
+    "author": "freestock-by-melissasundman",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "original": "https://live.staticflickr.com/5544/10409891834_f03b2092c7_b.jpg"
+   },
+   "check": {
+    "expected": "horse",
+    "checked_frames": 63,
+    "good_share": 1.0,
+    "mean_confidence": 0.954
+   },
+   "animated_from": "images/horse_01.jpg"
+  },
+  {
+   "id": "dog_01",
+   "kind": "photo",
+   "case": "dog",
+   "file": "images/dog_01.jpg",
+   "thumb": "thumbs/dog_01.jpg",
+   "title": [
+    "كلب",
+    "A dog"
+   ],
+   "note": [
+    "يُعرض الاسم فقط، بدون ردع",
+    "Name only, no deterrent"
+   ],
+   "credit": {
+    "source": "Flickr via Openverse",
+    "page": "https://www.flickr.com/photos/150258205@N05/32255598460",
+    "author": "krecimag",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "original": "https://live.staticflickr.com/604/32255598460_274caa2db0_b.jpg"
+   },
+   "check": {
+    "expected": "dog",
+    "confidence": 0.97,
+    "count": 1,
+    "wrong_classes": 0
+   }
+  },
+  {
+   "id": "dog_02",
+   "kind": "photo",
+   "case": "dog",
+   "file": "images/dog_02.jpg",
+   "thumb": "thumbs/dog_02.jpg",
+   "title": [
+    "كلب",
+    "A dog"
+   ],
+   "note": [
+    "يُعرض الاسم فقط، بدون ردع",
+    "Name only, no deterrent"
+   ],
+   "credit": {
+    "source": "Flickr via Openverse",
+    "page": "https://www.flickr.com/photos/18333300@N00/5052720811",
+    "author": "mbarrison",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "original": "https://live.staticflickr.com/4109/5052720811_50536ec422_b.jpg"
+   },
+   "check": {
+    "expected": "dog",
+    "confidence": 0.964,
+    "count": 1,
+    "wrong_classes": 0
+   }
+  },
+  {
+   "id": "dog_animated_1",
+   "kind": "video",
+   "case": "dog",
+   "file": "videos/dog_animated_1.mp4",
+   "thumb": "thumbs/dog_animated_1.jpg",
+   "previews": [
+    "previews/dog_animated_1/00.jpg",
+    "previews/dog_animated_1/01.jpg",
+    "previews/dog_animated_1/02.jpg",
+    "previews/dog_animated_1/03.jpg",
+    "previews/dog_animated_1/04.jpg",
+    "previews/dog_animated_1/05.jpg",
+    "previews/dog_animated_1/06.jpg",
+    "previews/dog_animated_1/07.jpg",
+    "previews/dog_animated_1/08.jpg",
+    "previews/dog_animated_1/09.jpg",
+    "previews/dog_animated_1/10.jpg",
+    "previews/dog_animated_1/11.jpg",
+    "previews/dog_animated_1/12.jpg",
+    "previews/dog_animated_1/13.jpg",
+    "previews/dog_animated_1/14.jpg",
+    "previews/dog_animated_1/15.jpg"
+   ],
+   "duration": 10.0,
+   "title": [
+    "كلب (صورة متحركة)",
+    "A dog (animated photo)"
+   ],
+   "note": [
+    "يُعرض الاسم فقط، بدون ردع",
+    "Name only, no deterrent"
+   ],
+   "credit": {
+    "source": "Flickr via Openverse",
+    "page": "https://www.flickr.com/photos/150258205@N05/32255598460",
+    "author": "krecimag",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "original": "https://live.staticflickr.com/604/32255598460_274caa2db0_b.jpg"
+   },
+   "check": {
+    "expected": "dog",
+    "checked_frames": 63,
+    "good_share": 1.0,
+    "mean_confidence": 0.966
+   },
+   "animated_from": "images/dog_01.jpg"
+  },
+  {
+   "id": "empty_01",
+   "kind": "photo",
+   "case": "empty",
+   "file": "images/empty_01.jpg",
+   "thumb": "thumbs/empty_01.jpg",
+   "title": [
+    "مزرعة بدون هدف",
+    "A farm with no target"
+   ],
+   "note": [
+    "لا هدف، لا ردع",
+    "No target, no deterrent"
+   ],
+   "credit": {
+    "source": "Flickr via Openverse",
+    "page": "https://www.flickr.com/photos/9763931@N04/6997659804",
+    "author": "Lee Cannon",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "original": "https://live.staticflickr.com/7068/6997659804_b53b10a409_b.jpg"
+   },
+   "check": {
+    "expected": "empty",
+    "confidence": 1.0,
+    "count": 0,
+    "wrong_classes": 0
+   }
+  }
+ ]
+}

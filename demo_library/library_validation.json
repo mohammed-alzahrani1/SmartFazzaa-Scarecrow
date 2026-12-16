@@ -1,0 +1,8076 @@
+{
+ "model": "YOLO26s (COCO) + Round 2",
+ "thresholds": {
+  "monkey": 0.12,
+  "bird": 0.3,
+  "others": 0.4
+ },
+ "rules": {
+  "min_photo_conf": {
+   "monkey": 0.45,
+   "bird": 0.45,
+   "person": 0.6,
+   "sheep": 0.55,
+   "cow": 0.55,
+   "horse": 0.55,
+   "dog": 0.55
+  },
+  "min_video_good": 0.85
+ },
+ "photos": [
+  {
+   "file": "candidates/image/monkey/Aire-de-repartition-Papio-hamadryas.png",
+   "case": "monkey",
+   "found": []
+  },
+  {
+   "file": "candidates/image/monkey/Bojog_-_Flickr_-_.charlie._....jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.824
+    ],
+    [
+     "monkey",
+     0.239
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Em_-_Papio_hamadryas.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.808
+    ],
+    [
+     "monkey",
+     0.783
+    ],
+    [
+     "sheep",
+     0.522
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Habitat_Mono_Hamadryas.jpg",
+   "case": "monkey",
+   "found": []
+  },
+  {
+   "file": "candidates/image/monkey/Habitat_Mono_Hamadryas_2.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "bird",
+     0.553
+    ],
+    [
+     "bird",
+     0.489
+    ],
+    [
+     "bird",
+     0.476
+    ],
+    [
+     "bird",
+     0.44
+    ],
+    [
+     "bird",
+     0.435
+    ],
+    [
+     "bird",
+     0.421
+    ],
+    [
+     "bird",
+     0.388
+    ],
+    [
+     "bird",
+     0.372
+    ],
+    [
+     "bird",
+     0.359
+    ],
+    [
+     "bird",
+     0.32
+    ],
+    [
+     "bird",
+     0.313
+    ],
+    [
+     "bird",
+     0.307
+    ],
+    [
+     "bird",
+     0.307
+    ],
+    [
+     "person",
+     0.692
+    ],
+    [
+     "person",
+     0.478
+    ],
+    [
+     "person",
+     0.474
+    ],
+    [
+     "person",
+     0.459
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Hamadryas_Baboon_8352531742_.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.876
+    ],
+    [
+     "dog",
+     0.953
+    ],
+    [
+     "person",
+     0.449
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Hamadryas_Baboon_area.png",
+   "case": "monkey",
+   "found": []
+  },
+  {
+   "file": "candidates/image/monkey/Hamadryas_Baboon_imported_from_iNaturalist_photo_208464977_on_17_March_2024.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.819
+    ],
+    [
+     "monkey",
+     0.797
+    ],
+    [
+     "monkey",
+     0.769
+    ],
+    [
+     "monkey",
+     0.731
+    ],
+    [
+     "monkey",
+     0.729
+    ],
+    [
+     "monkey",
+     0.546
+    ],
+    [
+     "monkey",
+     0.527
+    ],
+    [
+     "monkey",
+     0.508
+    ],
+    [
+     "monkey",
+     0.424
+    ],
+    [
+     "monkey",
+     0.348
+    ],
+    [
+     "monkey",
+     0.258
+    ],
+    [
+     "monkey",
+     0.23
+    ],
+    [
+     "monkey",
+     0.201
+    ],
+    [
+     "monkey",
+     0.163
+    ],
+    [
+     "dog",
+     0.815
+    ],
+    [
+     "dog",
+     0.718
+    ],
+    [
+     "dog",
+     0.718
+    ],
+    [
+     "dog",
+     0.656
+    ],
+    [
+     "dog",
+     0.644
+    ],
+    [
+     "dog",
+     0.583
+    ],
+    [
+     "dog",
+     0.519
+    ],
+    [
+     "dog",
+     0.496
+    ],
+    [
+     "dog",
+     0.469
+    ],
+    [
+     "person",
+     0.459
+    ],
+    [
+     "person",
+     0.45
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Hamadryas_baboon_skull_-_Seoul_Zoo.jpg",
+   "case": "monkey",
+   "found": []
+  },
+  {
+   "file": "candidates/image/monkey/Hold_Tight_Monkey_Hodaidah_14409420598_.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.575
+    ],
+    [
+     "dog",
+     0.768
+    ],
+    [
+     "person",
+     0.604
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Ismail_Awan.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.342
+    ],
+    [
+     "monkey",
+     0.156
+    ],
+    [
+     "sheep",
+     0.572
+    ],
+    [
+     "sheep",
+     0.465
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Monkey_in_the_Taif.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.869
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Papio_hamadryas_taxidermied_at_G_teborgs_Naturhistoriska_Museum_8885.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.817
+    ],
+    [
+     "sheep",
+     0.741
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Papio_hamadryas_222958368.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.816
+    ],
+    [
+     "monkey",
+     0.363
+    ],
+    [
+     "sheep",
+     0.407
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Papio_hamadryas_258448410.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.881
+    ],
+    [
+     "monkey",
+     0.477
+    ],
+    [
+     "monkey",
+     0.22
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Papio_hamadryas_260302025.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.801
+    ],
+    [
+     "monkey",
+     0.196
+    ],
+    [
+     "dog",
+     0.941
+    ],
+    [
+     "bird",
+     0.31
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Papio_hamadryas_260302169.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.849
+    ],
+    [
+     "monkey",
+     0.291
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Papio_hamadryas_260302661.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.831
+    ],
+    [
+     "monkey",
+     0.721
+    ],
+    [
+     "monkey",
+     0.193
+    ],
+    [
+     "dog",
+     0.411
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Papio_hamadryas_453451446.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.864
+    ],
+    [
+     "monkey",
+     0.83
+    ]
+   ],
+   "accepted_as": "monkey_group"
+  },
+  {
+   "file": "candidates/image/monkey/Papio_hamadryas_453451787.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.864
+    ],
+    [
+     "monkey",
+     0.843
+    ]
+   ],
+   "accepted_as": "monkey_group"
+  },
+  {
+   "file": "candidates/image/monkey/Pawian_p_aszczowy_14759318949_.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.832
+    ],
+    [
+     "monkey",
+     0.709
+    ]
+   ],
+   "accepted_as": "monkey_group"
+  },
+  {
+   "file": "candidates/image/monkey/Pawian_p_aszczowy_14759321949_.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.777
+    ],
+    [
+     "monkey",
+     0.763
+    ]
+   ],
+   "accepted_as": "monkey_group"
+  },
+  {
+   "file": "candidates/image/monkey/Pawian_p_aszczowy_14759449607_.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.81
+    ],
+    [
+     "dog",
+     0.662
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Pubert_hamadryas_baboon_.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.829
+    ],
+    [
+     "dog",
+     0.659
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Sexual_swelling_in_female_Hamadryas_baboon.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.825
+    ],
+    [
+     "monkey",
+     0.286
+    ],
+    [
+     "dog",
+     0.485
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Hamadryas_baboon.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.701
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Hamadryas_baboon_Papio_hamadryas_female.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.417
+    ],
+    [
+     "dog",
+     0.52
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Hamadryas_baboon_Papio_hamadryas_juvenile_male.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.762
+    ],
+    [
+     "dog",
+     0.674
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Hamadryas_baboon_Papio_hamadryas_mother_and_baby.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.677
+    ],
+    [
+     "monkey",
+     0.497
+    ],
+    [
+     "monkey",
+     0.192
+    ],
+    [
+     "dog",
+     0.76
+    ],
+    [
+     "dog",
+     0.421
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Hamadr_ade_Papio_hamadryas_Tierpark_Hellabrunn_M_nich_Alemania_2012-06-17_DD_01.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.707
+    ],
+    [
+     "dog",
+     0.737
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Hamadr_ade_Papio_hamadryas_Tierpark_Hellabrunn_M_nich_Alemania_2012-06-17_DD_02.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.852
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Hamadr_ade_Papio_hamadryas_Tierpark_Hellabrunn_M_nich_Alemania_2012-06-17_DD_03.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.82
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Hamadr_ade_Papio_hamadryas_Tierpark_Hellabrunn_M_nich_Alemania_2012-06-17_DD_04.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.83
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Hamadr_ade_Papio_hamadryas_Tierpark_Hellabrunn_M_nich_Alemania_2012-06-17_DD_05.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.832
+    ],
+    [
+     "monkey",
+     0.831
+    ],
+    [
+     "monkey",
+     0.79
+    ],
+    [
+     "dog",
+     0.963
+    ],
+    [
+     "dog",
+     0.957
+    ],
+    [
+     "dog",
+     0.949
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Hamadr_ade_Papio_hamadryas_Tierpark_Hellabrunn_M_nich_Alemania_2012-06-17_DD_06.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.837
+    ],
+    [
+     "monkey",
+     0.719
+    ]
+   ],
+   "accepted_as": "monkey_group"
+  },
+  {
+   "file": "candidates/image/monkey/Hamadr_ade_Papio_hamadryas_Tierpark_Hellabrunn_M_nich_Alemania_2012-06-17_DD_07.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.83
+    ],
+    [
+     "bird",
+     0.724
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Hamadr_ade_Papio_hamadryas_Tierpark_Hellabrunn_M_nich_Alemania_2012-06-17_DD_08.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.826
+    ],
+    [
+     "bird",
+     0.903
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Hamadr_ade_Papio_hamadryas_Tierpark_Hellabrunn_M_nich_Alemania_2012-06-17_DD_09.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.61
+    ],
+    [
+     "bird",
+     0.779
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Hamadr_ade_Papio_hamadryas_Tierpark_Hellabrunn_M_nich_Alemania_2012-06-17_DD_10.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.833
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Hamadr_ade_Papio_hamadryas_Tierpark_Hellabrunn_M_nich_Alemania_2012-06-17_DD_11.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.787
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Hamadr_ade_Papio_hamadryas_Tierpark_Hellabrunn_M_nich_Alemania_2012-06-17_DD_12.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.844
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Hamadr_ade_Papio_hamadryas_Tierpark_Hellabrunn_M_nich_Alemania_2012-06-17_DD_13.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.816
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Hamadr_ade_Papio_hamadryas_Tierpark_Hellabrunn_M_nich_Alemania_2012-06-17_DD_14.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.679
+    ],
+    [
+     "monkey",
+     0.553
+    ],
+    [
+     "monkey",
+     0.132
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Hamadr_ade_Papio_hamadryas_Tierpark_Hellabrunn_M_nich_Alemania_2012-06-17_DD_15.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.891
+    ],
+    [
+     "monkey",
+     0.865
+    ],
+    [
+     "monkey",
+     0.787
+    ],
+    [
+     "monkey",
+     0.536
+    ],
+    [
+     "sheep",
+     0.49
+    ],
+    [
+     "dog",
+     0.415
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Hamadr_ade_Papio_hamadryas_Tierpark_Hellabrunn_M_nich_Alemania_2012-06-17_DD_16.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.757
+    ],
+    [
+     "monkey",
+     0.693
+    ],
+    [
+     "bird",
+     0.341
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Hamadr_ade_Papio_hamadryas_Tierpark_Hellabrunn_M_nich_Alemania_2012-06-17_DD_17.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.851
+    ],
+    [
+     "monkey",
+     0.627
+    ],
+    [
+     "bird",
+     0.371
+    ],
+    [
+     "bird",
+     0.325
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Hamadr_ade_Papio_hamadryas_Tierpark_Hellabrunn_M_nich_Alemania_2012-06-17_DD_18.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.853
+    ],
+    [
+     "monkey",
+     0.518
+    ],
+    [
+     "dog",
+     0.544
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Papio_hamadryas_Cologne_Zoo.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.806
+    ],
+    [
+     "monkey",
+     0.8
+    ],
+    [
+     "monkey",
+     0.713
+    ],
+    [
+     "monkey",
+     0.471
+    ]
+   ],
+   "accepted_as": "monkey_group"
+  },
+  {
+   "file": "candidates/image/monkey/Papio_hamadryas_Warsaw_ZOO.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.794
+    ],
+    [
+     "monkey",
+     0.686
+    ],
+    [
+     "monkey",
+     0.534
+    ],
+    [
+     "monkey",
+     0.211
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Paviane_Papio_Tierpark_Hellabrunn_1.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.88
+    ],
+    [
+     "monkey",
+     0.848
+    ],
+    [
+     "bird",
+     0.615
+    ],
+    [
+     "bird",
+     0.451
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Captive_Monkey_Ethiopia_15101792267_.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.679
+    ],
+    [
+     "bird",
+     0.351
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Mirror_test_with_a_Baboon.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.84
+    ],
+    [
+     "dog",
+     0.926
+    ],
+    [
+     "person",
+     0.648
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Mirror_test_with_a_Baboon_cropped_.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.805
+    ],
+    [
+     "dog",
+     0.895
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Typhoon_the_baboon.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.791
+    ],
+    [
+     "person",
+     0.907
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/004_Baboon_mother_and_child_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.826
+    ],
+    [
+     "monkey",
+     0.812
+    ],
+    [
+     "bird",
+     0.444
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Hamadryas_Baboon_cfe2d49d.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.835
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Hamadryas_Baboon_Papio_hamadryas__893a51b5.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.857
+    ],
+    [
+     "dog",
+     0.925
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Hamadryas_Baboon_Mantelpavian_Papio_hamadryas__fdaac7c9.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.766
+    ],
+    [
+     "dog",
+     0.725
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Hamadryas_Baboon_1ecc7f6e.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.876
+    ],
+    [
+     "dog",
+     0.953
+    ],
+    [
+     "person",
+     0.449
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Hamadryas_Baboon_70588393.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.779
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Hamadryas_Baboon_Mantelpavian_Papio_hamadryas__dbea84e6.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.741
+    ],
+    [
+     "dog",
+     0.898
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Hamadryas_Baboon_7209b240.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.882
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Grooming_Hamadryas_Baboons_6d862ccc.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.859
+    ],
+    [
+     "monkey",
+     0.507
+    ]
+   ],
+   "accepted_as": "monkey_group"
+  },
+  {
+   "file": "candidates/image/monkey/Hamadryas_Baboon_Harem_3c7c316e.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.849
+    ],
+    [
+     "monkey",
+     0.833
+    ],
+    [
+     "monkey",
+     0.813
+    ],
+    [
+     "monkey",
+     0.752
+    ],
+    [
+     "monkey",
+     0.716
+    ],
+    [
+     "monkey",
+     0.707
+    ],
+    [
+     "monkey",
+     0.55
+    ],
+    [
+     "monkey",
+     0.485
+    ],
+    [
+     "monkey",
+     0.483
+    ],
+    [
+     "monkey",
+     0.446
+    ],
+    [
+     "monkey",
+     0.415
+    ],
+    [
+     "monkey",
+     0.293
+    ],
+    [
+     "monkey",
+     0.228
+    ],
+    [
+     "monkey",
+     0.157
+    ],
+    [
+     "person",
+     0.629
+    ],
+    [
+     "person",
+     0.597
+    ],
+    [
+     "person",
+     0.593
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Another_sad_fellow-_a_Hamadryas_Baboon_df6a385c.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.796
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Hamadryas_Baboon_Singapore_Zoo_4213e537.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.887
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Angry_Female_Hamadryas_Baboon_9d0bbabc.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.841
+    ],
+    [
+     "cow",
+     0.737
+    ],
+    [
+     "dog",
+     0.722
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Hamadryas_Baboon_75518b4c.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.889
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Male_Hamadryas_Baboon_d1266954.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.851
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Male_Hamadryas_Baboon_50ede53f.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.751
+    ],
+    [
+     "monkey",
+     0.16
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Hamadryas_Baboon_eating_a_Grape_d6176fa0.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.629
+    ],
+    [
+     "monkey",
+     0.546
+    ]
+   ],
+   "accepted_as": "monkey_group"
+  },
+  {
+   "file": "candidates/image/monkey/Hamadryas_Baboons_118fd14c.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.744
+    ],
+    [
+     "bird",
+     0.897
+    ],
+    [
+     "bird",
+     0.87
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Male_Hamadryas_Baboon_69d803c7.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.593
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Baby_Yellow_Baboons_Papio_cynocephalus_Maasai_Mara_4092a2bc.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.649
+    ],
+    [
+     "monkey",
+     0.555
+    ],
+    [
+     "monkey",
+     0.218
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Baboon_42f29124.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.923
+    ],
+    [
+     "dog",
+     0.434
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Baboons_Meditation_780f27ca.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.656
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Gelada_Baboon_Ethiopia_a0492721.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.866
+    ],
+    [
+     "dog",
+     0.404
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Male_Olive_Baboon_Maasai_Mara_0246eac5.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.906
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Female_Gelada_Baboon_Ethiopia_429d58e0.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.876
+    ],
+    [
+     "sheep",
+     0.724
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Gelada_Baboon_Ethiopia_4b9cfa60.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.822
+    ],
+    [
+     "dog",
+     0.827
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Gelada_Baboon_Ethiopia_fd10e1da.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.897
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/_Baby_Baboons_in_the_Mist_3b601883.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "bird",
+     0.711
+    ],
+    [
+     "bird",
+     0.496
+    ],
+    [
+     "bird",
+     0.411
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/ONTARIO-00424_-_Baboons_2a7dcbef.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.873
+    ],
+    [
+     "monkey",
+     0.624
+    ],
+    [
+     "monkey",
+     0.229
+    ],
+    [
+     "monkey",
+     0.151
+    ],
+    [
+     "bird",
+     0.595
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/ONTARIO-00419_-_Baboons_9bc55b53.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.833
+    ],
+    [
+     "monkey",
+     0.806
+    ],
+    [
+     "bird",
+     0.67
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Up_Close_Gelada_Baboon_Ethiopia_ba62157f.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.872
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Baboon_with_erection_058941a8.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.767
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Gelada_Baboons_Ethiopia_0fa5ab2e.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.717
+    ],
+    [
+     "monkey",
+     0.37
+    ],
+    [
+     "dog",
+     0.9
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Gelada_Baboon_3d1587f7.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.84
+    ],
+    [
+     "bird",
+     0.74
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Male_Gelada_Baboon_Chenek_Simien_Mountains_4f9f1d28.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.812
+    ],
+    [
+     "dog",
+     0.419
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Baboons._475692fc.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.852
+    ],
+    [
+     "monkey",
+     0.842
+    ],
+    [
+     "monkey",
+     0.193
+    ],
+    [
+     "dog",
+     0.883
+    ],
+    [
+     "dog",
+     0.764
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Easyride_Olive_Baboons_Uganda_9c200820.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.74
+    ],
+    [
+     "monkey",
+     0.713
+    ],
+    [
+     "monkey",
+     0.339
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Yellow_Baboon_Troop_11889380.jpg",
+   "case": "monkey",
+   "found": []
+  },
+  {
+   "file": "candidates/image/monkey/Yellow_Baboon_Troop_06063ccf.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.485
+    ],
+    [
+     "monkey",
+     0.247
+    ],
+    [
+     "monkey",
+     0.142
+    ],
+    [
+     "bird",
+     0.319
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Baboon_Troop_f4f0d8f3.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.747
+    ],
+    [
+     "monkey",
+     0.61
+    ],
+    [
+     "monkey",
+     0.512
+    ],
+    [
+     "monkey",
+     0.454
+    ],
+    [
+     "monkey",
+     0.258
+    ],
+    [
+     "bird",
+     0.526
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Baboon_Troop_c13086a3.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.534
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Baboon_Troop_7527b697.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "person",
+     0.601
+    ],
+    [
+     "person",
+     0.551
+    ],
+    [
+     "person",
+     0.502
+    ],
+    [
+     "person",
+     0.441
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Baboon_Troop_6e3a88d8.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.851
+    ],
+    [
+     "monkey",
+     0.838
+    ],
+    [
+     "monkey",
+     0.831
+    ],
+    [
+     "monkey",
+     0.76
+    ],
+    [
+     "monkey",
+     0.756
+    ],
+    [
+     "monkey",
+     0.729
+    ],
+    [
+     "monkey",
+     0.693
+    ],
+    [
+     "monkey",
+     0.607
+    ],
+    [
+     "monkey",
+     0.574
+    ],
+    [
+     "monkey",
+     0.219
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Doucki_-_A_baboon_troope_we_saw_about_200__aa9fafaa.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "cow",
+     0.473
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/here_he_comes_Baboon_troop_Kruger_Park_4cf17aa1.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "dog",
+     0.769
+    ],
+    [
+     "dog",
+     0.76
+    ],
+    [
+     "dog",
+     0.446
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Gelada_Baboons_Simien_Mountains_Ethiopia_cb65a940.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.768
+    ],
+    [
+     "monkey",
+     0.718
+    ],
+    [
+     "monkey",
+     0.694
+    ],
+    [
+     "monkey",
+     0.653
+    ],
+    [
+     "monkey",
+     0.622
+    ],
+    [
+     "monkey",
+     0.615
+    ],
+    [
+     "monkey",
+     0.565
+    ],
+    [
+     "monkey",
+     0.496
+    ],
+    [
+     "monkey",
+     0.442
+    ],
+    [
+     "monkey",
+     0.44
+    ],
+    [
+     "monkey",
+     0.439
+    ],
+    [
+     "monkey",
+     0.422
+    ],
+    [
+     "monkey",
+     0.312
+    ],
+    [
+     "monkey",
+     0.288
+    ],
+    [
+     "monkey",
+     0.258
+    ],
+    [
+     "monkey",
+     0.14
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/ALPHA_The_dominant_male__fe4e674f.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.862
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Baboon_eating_bird_seed_a91aadf0.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.877
+    ],
+    [
+     "dog",
+     0.686
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Chunky_Monkey_a8da4e8e.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.817
+    ],
+    [
+     "dog",
+     0.492
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/MEDFLAG_11_Ghana_July_2011_accad8bd.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.839
+    ],
+    [
+     "person",
+     0.88
+    ],
+    [
+     "sheep",
+     0.698
+    ],
+    [
+     "person",
+     0.635
+    ],
+    [
+     "person",
+     0.436
+    ],
+    [
+     "person",
+     0.415
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Hold_me_close_4cb6d5db.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.863
+    ],
+    [
+     "monkey",
+     0.385
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/_NoStroller_b29ec09f.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.82
+    ],
+    [
+     "dog",
+     0.95
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Baboon_pulling_the_bird_feeder_ae40cb33.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.842
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Wha-_what_time_is_it__755d67de.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.843
+    ],
+    [
+     "monkey",
+     0.532
+    ]
+   ],
+   "accepted_as": "monkey_group"
+  },
+  {
+   "file": "candidates/image/monkey/Family_time_8afaf234.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.841
+    ],
+    [
+     "monkey",
+     0.704
+    ],
+    [
+     "monkey",
+     0.509
+    ]
+   ],
+   "accepted_as": "monkey_group"
+  },
+  {
+   "file": "candidates/image/monkey/Baboon_group_cac4d86e.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.809
+    ],
+    [
+     "monkey",
+     0.742
+    ],
+    [
+     "monkey",
+     0.584
+    ],
+    [
+     "monkey",
+     0.326
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Ageing_Rock-star_cf9f43c5.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.863
+    ],
+    [
+     "dog",
+     0.582
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Race_Night_fe86bd87.jpg",
+   "case": "monkey",
+   "found": []
+  },
+  {
+   "file": "candidates/image/monkey/Gelada_Baboons_Simien_Mtns_Ethiopia_7129d2b5.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.643
+    ],
+    [
+     "monkey",
+     0.522
+    ],
+    [
+     "monkey",
+     0.326
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Then_he_laughed_into_my_eyes._aeaabfe9.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.873
+    ],
+    [
+     "dog",
+     0.581
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Red_Titi_Monkey_EXPLORE__db0d8af9.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.942
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Baboon_Kruger_Park_South_Africa_79034a69.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.905
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Gelada_Baboon_15e2e6f5.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "dog",
+     0.63
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Listen_Up_Gelada_Baboons_499563f6.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.76
+    ],
+    [
+     "monkey",
+     0.692
+    ],
+    [
+     "monkey",
+     0.602
+    ],
+    [
+     "monkey",
+     0.309
+    ],
+    [
+     "monkey",
+     0.143
+    ],
+    [
+     "sheep",
+     0.461
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/School_Children_Performing_cb6b3292.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "person",
+     0.83
+    ],
+    [
+     "person",
+     0.789
+    ],
+    [
+     "person",
+     0.716
+    ],
+    [
+     "person",
+     0.647
+    ],
+    [
+     "person",
+     0.572
+    ],
+    [
+     "person",
+     0.507
+    ],
+    [
+     "person",
+     0.471
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/The_flight_of_the_Congress_6691062f.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.275
+    ],
+    [
+     "monkey",
+     0.239
+    ],
+    [
+     "monkey",
+     0.161
+    ],
+    [
+     "horse",
+     0.691
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Gelada_Baboon_15af2112.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.865
+    ],
+    [
+     "dog",
+     0.965
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Gelada_Baboon_6e2d89f9.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.852
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Gelada_Baboon_0518187f.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.804
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Gelada_Baboon_bbc144ec.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.597
+    ],
+    [
+     "monkey",
+     0.414
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Male_Baboon_64c4a74f.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.826
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Great_Kids_-_Great_Teacher_44f34f29.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "person",
+     0.884
+    ],
+    [
+     "person",
+     0.873
+    ],
+    [
+     "person",
+     0.843
+    ],
+    [
+     "person",
+     0.843
+    ],
+    [
+     "person",
+     0.84
+    ],
+    [
+     "person",
+     0.83
+    ],
+    [
+     "person",
+     0.784
+    ],
+    [
+     "person",
+     0.716
+    ],
+    [
+     "person",
+     0.705
+    ],
+    [
+     "person",
+     0.632
+    ],
+    [
+     "person",
+     0.556
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Soa_Kay_Dellas_and_Helmut_a4bc638d.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "person",
+     0.943
+    ],
+    [
+     "person",
+     0.935
+    ],
+    [
+     "person",
+     0.91
+    ],
+    [
+     "person",
+     0.909
+    ],
+    [
+     "person",
+     0.886
+    ],
+    [
+     "person",
+     0.852
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Macaque_-_Monkey_Cave_Temple_-_Thailand_ed6d6e55.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.889
+    ],
+    [
+     "monkey",
+     0.176
+    ],
+    [
+     "dog",
+     0.453
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Macaque_Monkey_e3248a0a.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.886
+    ],
+    [
+     "dog",
+     0.691
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Bali_073_-_Ubud_-_Balinese_Macaque_monkey_abfa1ef4.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.862
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Macaque_Monkeys_in_Research_for_Animal_Testing_97681be7.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.821
+    ],
+    [
+     "monkey",
+     0.378
+    ],
+    [
+     "monkey",
+     0.223
+    ],
+    [
+     "monkey",
+     0.21
+    ],
+    [
+     "dog",
+     0.676
+    ],
+    [
+     "dog",
+     0.579
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Macaque_Monkey_f10e8231.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.835
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Barbary_macaque_monkey_47c3304a.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.858
+    ],
+    [
+     "dog",
+     0.629
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Eating_barbary_macaque_monkey_4e28ac6c.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.896
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Barbary_macaque_monkey_fd29faad.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.841
+    ],
+    [
+     "dog",
+     0.908
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Macaque_Monkey_Yunnan_ec522781.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.871
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Japanese_Macaque_Monkey_43bfe9c5.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.911
+    ],
+    [
+     "dog",
+     0.647
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Macaque_Monkeys_cba90076.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.851
+    ],
+    [
+     "monkey",
+     0.818
+    ],
+    [
+     "dog",
+     0.91
+    ],
+    [
+     "dog",
+     0.768
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Macaque_Monkey_87aa9f97.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.879
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Japanese_macaque_monkey_and_infant_cac758b2.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.889
+    ],
+    [
+     "monkey",
+     0.846
+    ],
+    [
+     "monkey",
+     0.84
+    ],
+    [
+     "monkey",
+     0.799
+    ],
+    [
+     "monkey",
+     0.46
+    ],
+    [
+     "monkey",
+     0.126
+    ],
+    [
+     "dog",
+     0.608
+    ],
+    [
+     "dog",
+     0.547
+    ],
+    [
+     "dog",
+     0.41
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Sex_Japanese_Macaque_Monkey_Park_Mount_Takao_bf948189.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.54
+    ],
+    [
+     "monkey",
+     0.44
+    ],
+    [
+     "monkey",
+     0.299
+    ],
+    [
+     "monkey",
+     0.228
+    ],
+    [
+     "monkey",
+     0.195
+    ],
+    [
+     "dog",
+     0.708
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Greens_Macaque_Monkey_da503670.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.861
+    ],
+    [
+     "bird",
+     0.537
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/scared_of_the_macaques_monkey_spawned_of_satan_a4e044fa.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "person",
+     0.874
+    ],
+    [
+     "person",
+     0.43
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Japanese_Macaque_Monkey_c08abb5e.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.884
+    ],
+    [
+     "bird",
+     0.727
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Japanese_Macaque_Monkey_Park_Mount_Takao_d1900c6d.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.863
+    ],
+    [
+     "monkey",
+     0.8
+    ],
+    [
+     "monkey",
+     0.613
+    ],
+    [
+     "dog",
+     0.806
+    ],
+    [
+     "dog",
+     0.789
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Vervet_Monkey_Uganda_c172772e.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.903
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Vervet_Monkey_Uganda_e4e71613.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.891
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Vervet_Monkeys_7cd56e58.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.859
+    ],
+    [
+     "monkey",
+     0.669
+    ],
+    [
+     "dog",
+     0.625
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Vervet_Monkey_Uganda_6d7517af.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.747
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/A_Vervet_Monkey_4f0ce4da.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.717
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Vervet_Monkey_bc00e551.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.917
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Vervet_Monkey_Uganda_8f303b9c.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.821
+    ],
+    [
+     "dog",
+     0.457
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Vervet_Monkeys_Grooming_171d2147.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.827
+    ],
+    [
+     "monkey",
+     0.812
+    ]
+   ],
+   "accepted_as": "monkey_group"
+  },
+  {
+   "file": "candidates/image/monkey/Vervet_Monkey_Family_57c6e1bb.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.698
+    ],
+    [
+     "monkey",
+     0.526
+    ]
+   ],
+   "accepted_as": "monkey_group"
+  },
+  {
+   "file": "candidates/image/monkey/Vervet_monkey_c1496b75.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.853
+    ],
+    [
+     "monkey",
+     0.202
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Vervet_Monkey_Family_3f1cfa8b.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.789
+    ],
+    [
+     "monkey",
+     0.784
+    ],
+    [
+     "monkey",
+     0.753
+    ],
+    [
+     "monkey",
+     0.148
+    ],
+    [
+     "sheep",
+     0.748
+    ],
+    [
+     "sheep",
+     0.638
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Vervet_Monkey_Uganda_4d71e509.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.827
+    ],
+    [
+     "sheep",
+     0.574
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Vervet_Monkey_822eecca.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.785
+    ],
+    [
+     "sheep",
+     0.761
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Vervet_Monkey_Uganda_ee1e42c9.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.815
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Vervet_Monkey_ca19106b.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.826
+    ],
+    [
+     "monkey",
+     0.177
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Vervet_Monkey_767b4bbf.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.86
+    ]
+   ],
+   "accepted_as": "monkey"
+  },
+  {
+   "file": "candidates/image/monkey/Vervet_monkey_Krugersdorp_game_reserve_78137dfe.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.883
+    ],
+    [
+     "bird",
+     0.958
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/monkey/Vervet_Monkey_02a2ce00.jpg",
+   "case": "monkey",
+   "found": [
+    [
+     "monkey",
+     0.903
+    ],
+    [
+     "dog",
+     0.785
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/bird/Pigeon_b96d44ce.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.93
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Band-tailed_Pigeon_16f5aa67.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.942
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Crowned_Pigeon_fdd8689c.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.893
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Blue_Crowned_Pigeon_397f8a23.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.956
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Nicobar_Pigeon_119ebfcb.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.935
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/The_Royal_Couple_Victoria_Crowned_Pigeons_051cc1b9.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.588
+    ],
+    [
+     "bird",
+     0.536
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Pigeons_party_b1b541c3.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.525
+    ],
+    [
+     "bird",
+     0.505
+    ],
+    [
+     "bird",
+     0.451
+    ],
+    [
+     "bird",
+     0.424
+    ],
+    [
+     "bird",
+     0.4
+    ],
+    [
+     "bird",
+     0.397
+    ],
+    [
+     "bird",
+     0.384
+    ],
+    [
+     "bird",
+     0.382
+    ],
+    [
+     "bird",
+     0.378
+    ],
+    [
+     "bird",
+     0.378
+    ],
+    [
+     "bird",
+     0.377
+    ],
+    [
+     "bird",
+     0.347
+    ],
+    [
+     "bird",
+     0.321
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Pigeon_Morning_a8a810b1.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.758
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/One-Legged_Pigeon_adfa0367.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.606
+    ],
+    [
+     "cow",
+     0.521
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/bird/kereru_new_Zealand_Wood_Pigeon_8cd7b151.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "monkey",
+     0.44
+    ],
+    [
+     "bird",
+     0.88
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/bird/Bright_Nicobar_Pigeon_ab534c12.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.891
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Pigeon_II_d091fb5c.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "person",
+     0.942
+    ],
+    [
+     "person",
+     0.914
+    ],
+    [
+     "bird",
+     0.895
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/bird/Rome_-_The_Pantheon_-_May_2015_-_Candid_-_German_Tourist_wit_a5e73f5a.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "person",
+     0.917
+    ],
+    [
+     "person",
+     0.818
+    ],
+    [
+     "person",
+     0.626
+    ],
+    [
+     "bird",
+     0.572
+    ],
+    [
+     "person",
+     0.47
+    ],
+    [
+     "bird",
+     0.462
+    ],
+    [
+     "person",
+     0.416
+    ],
+    [
+     "person",
+     0.647
+    ],
+    [
+     "person",
+     0.626
+    ],
+    [
+     "person",
+     0.624
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/bird/Pigeon_e6af9860.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.943
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Bird_-_Visit_of_a_green_pigeon_by_iezalel_williams_DSCN3574-_acf62cf3.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.944
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/child_with_pigeons_8b91a983.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "person",
+     0.908
+    ],
+    [
+     "person",
+     0.88
+    ],
+    [
+     "bird",
+     0.823
+    ],
+    [
+     "person",
+     0.787
+    ],
+    [
+     "bird",
+     0.767
+    ],
+    [
+     "person",
+     0.677
+    ],
+    [
+     "person",
+     0.653
+    ],
+    [
+     "bird",
+     0.593
+    ],
+    [
+     "bird",
+     0.52
+    ],
+    [
+     "person",
+     0.49
+    ],
+    [
+     "bird",
+     0.474
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/bird/10_Pigeons_Watching_The_Sunset_ed3fb219.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.656
+    ],
+    [
+     "bird",
+     0.593
+    ],
+    [
+     "bird",
+     0.551
+    ],
+    [
+     "bird",
+     0.55
+    ],
+    [
+     "bird",
+     0.53
+    ],
+    [
+     "bird",
+     0.526
+    ],
+    [
+     "bird",
+     0.515
+    ],
+    [
+     "bird",
+     0.513
+    ],
+    [
+     "bird",
+     0.505
+    ],
+    [
+     "bird",
+     0.488
+    ],
+    [
+     "bird",
+     0.486
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Pigeon_1bf4e470.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.941
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/SPARROW_8da8b9a7.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "person",
+     0.92
+    ],
+    [
+     "bird",
+     0.853
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/bird/field_sparrow_foot_DC_2014-05-05-16.00.15_ZS_PMax_f2096097.jpg",
+   "case": "bird",
+   "found": []
+  },
+  {
+   "file": "candidates/image/bird/In_search_of_the_Maltese_Falcon_3_-_Female_Spanish_Sparrow_G_ab8a6508.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.958
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/raising_a_very_young_sparrow_-_another_roof_victim_b32f7178.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "monkey",
+     0.304
+    ],
+    [
+     "person",
+     0.759
+    ],
+    [
+     "person",
+     0.429
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/bird/Savannah_Sparrow_0dd233a7.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.843
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/field_sparrow_washington_d.c_2015-04-27-07.53.55_ZS_PMax_c10988e4.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.933
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/field_sparrow_foot_2015-04-27-07.48.43_ZS_PMax_ab50d72b.jpg",
+   "case": "bird",
+   "found": []
+  },
+  {
+   "file": "candidates/image/bird/Fox_Sparrow_Sooty__45c31b52.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.923
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Baby_Birds_House_Sparrows_waiting_to_be_fed_c09db6b2.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "person",
+     0.431
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/bird/Feeding_Sparrows_e27b1622.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.932
+    ],
+    [
+     "bird",
+     0.912
+    ],
+    [
+     "bird",
+     0.911
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Sparrow_8315711a.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.918
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Box_of_Dead_Sparrows_44f36afa.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.682
+    ],
+    [
+     "bird",
+     0.506
+    ],
+    [
+     "bird",
+     0.459
+    ],
+    [
+     "bird",
+     0.449
+    ],
+    [
+     "bird",
+     0.42
+    ],
+    [
+     "bird",
+     0.414
+    ],
+    [
+     "bird",
+     0.365
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Douching_Sparrows_c9606099.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.926
+    ],
+    [
+     "bird",
+     0.843
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Rock_Sparrow_Petronia_petronia__aac20c66.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.937
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/field_sparrow_head_dc_2014-05-05-16.16.18_ZS_PMax_eb3013ed.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.58
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/field_sparrow_back_dc_2014-05-05-15.52.32_ZS_PMax_3c100c14.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.769
+    ],
+    [
+     "bird",
+     0.339
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Jack_Sparrow_Sonic_cosplayers_344b97cc.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "person",
+     0.884
+    ],
+    [
+     "person",
+     0.784
+    ],
+    [
+     "person",
+     0.723
+    ],
+    [
+     "person",
+     0.644
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/bird/Sparrows_feeding_cfdf70de.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.954
+    ],
+    [
+     "bird",
+     0.948
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/crow_bird_852bed4e.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.821
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/_crow_bird_gotham_2497ad13.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.95
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Crowing_Bird_Volkspark_Wilmersdorf_fa2ff761.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.948
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Nevermore_Canberra_crow_bird_in_flight_wings_of_glory_not_qu_77f781ed.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "person",
+     0.422
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/bird/05_07_20_pm_06_33_45_crow_bird_raven_etc_8fd987bd.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.908
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Crow_3bc1778f.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.955
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Crow_65642fd6.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.963
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/A_Whiter_Shade_of_Pale_-_Wet_Crows_Study_1_79e7c8c9.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.932
+    ],
+    [
+     "bird",
+     0.781
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Crow_75cc387f.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.941
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Grand_Canyon_Raven_at_Hopi_Point_0081_a9342f11.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.953
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Crows_-_Towards_the_sun_i_fly_not_as_Icarus._7c435e07.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.915
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Crow_462a7015.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.954
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Flock_of_Birds_4741e420.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.551
+    ],
+    [
+     "bird",
+     0.532
+    ],
+    [
+     "bird",
+     0.522
+    ],
+    [
+     "bird",
+     0.494
+    ],
+    [
+     "bird",
+     0.492
+    ],
+    [
+     "bird",
+     0.474
+    ],
+    [
+     "bird",
+     0.474
+    ],
+    [
+     "bird",
+     0.472
+    ],
+    [
+     "bird",
+     0.455
+    ],
+    [
+     "bird",
+     0.436
+    ],
+    [
+     "bird",
+     0.432
+    ],
+    [
+     "bird",
+     0.417
+    ],
+    [
+     "bird",
+     0.414
+    ],
+    [
+     "bird",
+     0.412
+    ],
+    [
+     "bird",
+     0.41
+    ],
+    [
+     "bird",
+     0.404
+    ],
+    [
+     "bird",
+     0.398
+    ],
+    [
+     "bird",
+     0.396
+    ],
+    [
+     "bird",
+     0.39
+    ],
+    [
+     "bird",
+     0.388
+    ],
+    [
+     "bird",
+     0.385
+    ],
+    [
+     "bird",
+     0.38
+    ],
+    [
+     "bird",
+     0.376
+    ],
+    [
+     "bird",
+     0.366
+    ],
+    [
+     "bird",
+     0.354
+    ],
+    [
+     "bird",
+     0.347
+    ],
+    [
+     "bird",
+     0.341
+    ],
+    [
+     "bird",
+     0.332
+    ],
+    [
+     "bird",
+     0.332
+    ],
+    [
+     "bird",
+     0.327
+    ],
+    [
+     "bird",
+     0.322
+    ],
+    [
+     "bird",
+     0.321
+    ],
+    [
+     "bird",
+     0.312
+    ],
+    [
+     "bird",
+     0.311
+    ],
+    [
+     "bird",
+     0.309
+    ],
+    [
+     "bird",
+     0.308
+    ],
+    [
+     "bird",
+     0.304
+    ],
+    [
+     "bird",
+     0.303
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/FREE_Bird_Brush_5e29328c.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.87
+    ],
+    [
+     "bird",
+     0.811
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/crows_cb2ed107.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.726
+    ],
+    [
+     "bird",
+     0.686
+    ],
+    [
+     "bird",
+     0.675
+    ],
+    [
+     "bird",
+     0.67
+    ],
+    [
+     "bird",
+     0.639
+    ],
+    [
+     "bird",
+     0.61
+    ],
+    [
+     "bird",
+     0.607
+    ],
+    [
+     "bird",
+     0.605
+    ],
+    [
+     "bird",
+     0.594
+    ],
+    [
+     "bird",
+     0.571
+    ],
+    [
+     "bird",
+     0.561
+    ],
+    [
+     "bird",
+     0.556
+    ],
+    [
+     "bird",
+     0.55
+    ],
+    [
+     "bird",
+     0.529
+    ],
+    [
+     "bird",
+     0.529
+    ],
+    [
+     "bird",
+     0.526
+    ],
+    [
+     "bird",
+     0.523
+    ],
+    [
+     "bird",
+     0.517
+    ],
+    [
+     "bird",
+     0.492
+    ],
+    [
+     "bird",
+     0.471
+    ],
+    [
+     "bird",
+     0.469
+    ],
+    [
+     "bird",
+     0.462
+    ],
+    [
+     "bird",
+     0.461
+    ],
+    [
+     "bird",
+     0.432
+    ],
+    [
+     "bird",
+     0.39
+    ],
+    [
+     "bird",
+     0.387
+    ],
+    [
+     "bird",
+     0.365
+    ],
+    [
+     "bird",
+     0.362
+    ],
+    [
+     "bird",
+     0.358
+    ],
+    [
+     "bird",
+     0.353
+    ],
+    [
+     "bird",
+     0.35
+    ],
+    [
+     "bird",
+     0.35
+    ],
+    [
+     "bird",
+     0.332
+    ],
+    [
+     "bird",
+     0.326
+    ],
+    [
+     "bird",
+     0.306
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/On_Lancing_Beach_-_Feb_2015_-_Beachcomber_Crow_dc6590e3.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.933
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/crow_0c0dd212.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.954
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Bird_silhouette_87102b1d.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.922
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Silky_Camellia_Stuartia_malachodendron_with_Carolina_Turtle__a66c75bb.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.53
+    ],
+    [
+     "bird",
+     0.38
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Eurasian_Collared-Dove_Bird_1__65b1d0e9.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.919
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Eurasian_Collared-Dove_Bird_4_or_3_the_one_that_didn_t_fly_o_56bc0749.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "monkey",
+     0.414
+    ],
+    [
+     "bird",
+     0.83
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/bird/Eurasian_Collared-Dove_Bird_4_or_3_the_one_that_didn_t_fly_o_e8e4b2fb.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "monkey",
+     0.553
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/bird/Eurasian_Collared-Dove_Bird_4_or_3_the_one_that_didn_t_fly_o_55d862ac.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "monkey",
+     0.421
+    ],
+    [
+     "bird",
+     0.884
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/bird/Eurasian_Collared-Dove_Bird_1__a5aad5d5.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.895
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Eurasian_Collared-Dove_Bird_1__a6febfbc.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "monkey",
+     0.771
+    ],
+    [
+     "bird",
+     0.871
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/bird/Eurasian_Collared-Dove_Bird_3_or_4__f71b1c02.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "monkey",
+     0.766
+    ],
+    [
+     "monkey",
+     0.692
+    ],
+    [
+     "monkey",
+     0.565
+    ],
+    [
+     "bird",
+     0.932
+    ],
+    [
+     "bird",
+     0.932
+    ],
+    [
+     "bird",
+     0.929
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/bird/Dove_bird_eb069447.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.941
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Dove_bird_4516e6ed.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.945
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Lovely_pair_of_copper_tone_doves._Bird_trade_escapees._021a504a.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.922
+    ],
+    [
+     "bird",
+     0.912
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Eurasian_Collared-Doves_Bird_3_4__63835951.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.918
+    ],
+    [
+     "bird",
+     0.917
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/domestic_dove_-_Bird_Kingdom_-_Niagara_Falls_Ontario_Canada_6f48bb3d.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.92
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/mourning_dove_bird_Freedom_Park_Williamsburg_Va._8fb876d3.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.871
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/Dove_Bird_Kingdom_ca78acf8.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.633
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/mourning_dove_birding_patux_north_7.18.18_DSC_0883_0afc0f5e.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.934
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/mourning_dove_birding_1.1.19_artemesia_DSC_0400_f3eacba3.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.876
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/bird/mourning_dove_birding_NY_7.18_chuck_and_cindy_s_DSC_0437_0b5a24e2.jpg",
+   "case": "bird",
+   "found": [
+    [
+     "bird",
+     0.927
+    ]
+   ],
+   "accepted_as": "bird"
+  },
+  {
+   "file": "candidates/image/sheep/sheep_f3549760.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "sheep",
+     0.923
+    ],
+    [
+     "sheep",
+     0.92
+    ],
+    [
+     "sheep",
+     0.918
+    ],
+    [
+     "sheep",
+     0.66
+    ],
+    [
+     "sheep",
+     0.63
+    ],
+    [
+     "sheep",
+     0.608
+    ],
+    [
+     "sheep",
+     0.567
+    ],
+    [
+     "sheep",
+     0.434
+    ],
+    [
+     "sheep",
+     0.41
+    ]
+   ],
+   "accepted_as": "sheep"
+  },
+  {
+   "file": "candidates/image/sheep/Sheep_8f4cb963.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "sheep",
+     0.932
+    ],
+    [
+     "sheep",
+     0.921
+    ],
+    [
+     "sheep",
+     0.917
+    ],
+    [
+     "sheep",
+     0.903
+    ],
+    [
+     "sheep",
+     0.71
+    ]
+   ],
+   "accepted_as": "sheep"
+  },
+  {
+   "file": "candidates/image/sheep/Sheep_3adab729.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "sheep",
+     0.945
+    ],
+    [
+     "sheep",
+     0.913
+    ]
+   ],
+   "accepted_as": "sheep"
+  },
+  {
+   "file": "candidates/image/sheep/Sheep_2cde077f.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "sheep",
+     0.953
+    ],
+    [
+     "sheep",
+     0.931
+    ],
+    [
+     "sheep",
+     0.93
+    ]
+   ],
+   "accepted_as": "sheep"
+  },
+  {
+   "file": "candidates/image/sheep/Name_that_sheep_1afce4fd.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "sheep",
+     0.947
+    ],
+    [
+     "sheep",
+     0.938
+    ],
+    [
+     "sheep",
+     0.929
+    ],
+    [
+     "sheep",
+     0.918
+    ],
+    [
+     "sheep",
+     0.84
+    ]
+   ],
+   "accepted_as": "sheep"
+  },
+  {
+   "file": "candidates/image/sheep/Smoked_sheep_cba5eda9.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "sheep",
+     0.94
+    ],
+    [
+     "sheep",
+     0.914
+    ],
+    [
+     "sheep",
+     0.91
+    ]
+   ],
+   "accepted_as": "sheep"
+  },
+  {
+   "file": "candidates/image/sheep/sheep_8a2dbe7b.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "sheep",
+     0.958
+    ]
+   ],
+   "accepted_as": "sheep"
+  },
+  {
+   "file": "candidates/image/sheep/_sheep__cad93b80.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "sheep",
+     0.923
+    ],
+    [
+     "sheep",
+     0.918
+    ],
+    [
+     "sheep",
+     0.875
+    ],
+    [
+     "sheep",
+     0.636
+    ]
+   ],
+   "accepted_as": "sheep"
+  },
+  {
+   "file": "candidates/image/sheep/Sheep_4e034e34.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "sheep",
+     0.949
+    ],
+    [
+     "sheep",
+     0.938
+    ]
+   ],
+   "accepted_as": "sheep"
+  },
+  {
+   "file": "candidates/image/sheep/Sheep_1231213e.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "sheep",
+     0.921
+    ],
+    [
+     "sheep",
+     0.91
+    ],
+    [
+     "sheep",
+     0.881
+    ],
+    [
+     "sheep",
+     0.815
+    ],
+    [
+     "sheep",
+     0.638
+    ],
+    [
+     "sheep",
+     0.61
+    ],
+    [
+     "sheep",
+     0.476
+    ],
+    [
+     "sheep",
+     0.457
+    ]
+   ],
+   "accepted_as": "sheep"
+  },
+  {
+   "file": "candidates/image/sheep/Sheep_00185451.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "sheep",
+     0.929
+    ],
+    [
+     "sheep",
+     0.867
+    ]
+   ],
+   "accepted_as": "sheep"
+  },
+  {
+   "file": "candidates/image/sheep/Sheep_a0429d78.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "sheep",
+     0.938
+    ]
+   ],
+   "accepted_as": "sheep"
+  },
+  {
+   "file": "candidates/image/sheep/Sheep_b27eac18.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "sheep",
+     0.963
+    ]
+   ],
+   "accepted_as": "sheep"
+  },
+  {
+   "file": "candidates/image/sheep/Horny_Sheep_1d729de8.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "cow",
+     0.874
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/sheep/Herd_of_sheep_a5a798df.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "sheep",
+     0.764
+    ],
+    [
+     "sheep",
+     0.746
+    ],
+    [
+     "sheep",
+     0.638
+    ],
+    [
+     "sheep",
+     0.57
+    ],
+    [
+     "sheep",
+     0.541
+    ],
+    [
+     "sheep",
+     0.478
+    ]
+   ],
+   "accepted_as": "sheep"
+  },
+  {
+   "file": "candidates/image/sheep/Sheep_May_Safely_Grace_ab78ce73.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "sheep",
+     0.959
+    ]
+   ],
+   "accepted_as": "sheep"
+  },
+  {
+   "file": "candidates/image/sheep/Sheep_9ccbd4a7.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "sheep",
+     0.97
+    ]
+   ],
+   "accepted_as": "sheep"
+  },
+  {
+   "file": "candidates/image/sheep/Sheep_In_wales_3_of_3_explored__b928c8b4.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "sheep",
+     0.929
+    ],
+    [
+     "sheep",
+     0.917
+    ],
+    [
+     "sheep",
+     0.915
+    ]
+   ],
+   "accepted_as": "sheep"
+  },
+  {
+   "file": "candidates/image/sheep/Sheep_Flock_with_Herders_-_Outside_Village_of_Xinaliq_-_Cauc_92970b30.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "person",
+     0.486
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/sheep/_sheep_flock_followed_by_the_leading_bull_082103a3.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "sheep",
+     0.901
+    ],
+    [
+     "sheep",
+     0.842
+    ],
+    [
+     "sheep",
+     0.832
+    ],
+    [
+     "sheep",
+     0.798
+    ],
+    [
+     "sheep",
+     0.735
+    ],
+    [
+     "sheep",
+     0.635
+    ],
+    [
+     "sheep",
+     0.421
+    ],
+    [
+     "sheep",
+     0.4
+    ]
+   ],
+   "accepted_as": "sheep"
+  },
+  {
+   "file": "candidates/image/sheep/Sheep_Flock_with_Herders_-_Outside_Village_of_Xinaliq_-_Cauc_66029ddc.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "horse",
+     0.616
+    ],
+    [
+     "person",
+     0.514
+    ],
+    [
+     "person",
+     0.46
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/sheep/Zion_Bighorn_Sheep_Flock_71beeab2.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "sheep",
+     0.498
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/sheep/River_Valley_with_Sheep_Flock_and_Herders_-_Outside_Village__e3d46b91.jpg",
+   "case": "sheep",
+   "found": []
+  },
+  {
+   "file": "candidates/image/sheep/Sheep_flock_7ff0dd4c.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "sheep",
+     0.903
+    ],
+    [
+     "sheep",
+     0.893
+    ],
+    [
+     "sheep",
+     0.859
+    ],
+    [
+     "sheep",
+     0.857
+    ],
+    [
+     "sheep",
+     0.845
+    ],
+    [
+     "sheep",
+     0.745
+    ],
+    [
+     "sheep",
+     0.736
+    ],
+    [
+     "sheep",
+     0.573
+    ],
+    [
+     "sheep",
+     0.567
+    ],
+    [
+     "sheep",
+     0.509
+    ],
+    [
+     "sheep",
+     0.509
+    ],
+    [
+     "sheep",
+     0.441
+    ]
+   ],
+   "accepted_as": "sheep"
+  },
+  {
+   "file": "candidates/image/sheep/_sheep_flock_followed_by_the_leading_bull_de64ad10.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "sheep",
+     0.868
+    ],
+    [
+     "sheep",
+     0.698
+    ],
+    [
+     "sheep",
+     0.68
+    ],
+    [
+     "sheep",
+     0.634
+    ],
+    [
+     "sheep",
+     0.618
+    ],
+    [
+     "sheep",
+     0.609
+    ],
+    [
+     "sheep",
+     0.58
+    ],
+    [
+     "sheep",
+     0.574
+    ],
+    [
+     "sheep",
+     0.553
+    ]
+   ],
+   "accepted_as": "sheep"
+  },
+  {
+   "file": "candidates/image/sheep/_sheep_flock_followed_by_the_leading_bull_e83ff4f7.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "sheep",
+     0.791
+    ],
+    [
+     "sheep",
+     0.769
+    ],
+    [
+     "sheep",
+     0.749
+    ],
+    [
+     "sheep",
+     0.739
+    ],
+    [
+     "sheep",
+     0.692
+    ],
+    [
+     "sheep",
+     0.652
+    ],
+    [
+     "sheep",
+     0.612
+    ],
+    [
+     "sheep",
+     0.554
+    ],
+    [
+     "sheep",
+     0.547
+    ],
+    [
+     "sheep",
+     0.501
+    ],
+    [
+     "sheep",
+     0.49
+    ],
+    [
+     "sheep",
+     0.428
+    ]
+   ],
+   "accepted_as": "sheep"
+  },
+  {
+   "file": "candidates/image/sheep/Hagelslag_sheep_flock_81f4bd95.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "sheep",
+     0.454
+    ],
+    [
+     "sheep",
+     0.438
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/sheep/Black_white_sheep_flock_asleep_soon_after_sunrise._612916a5.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "sheep",
+     0.681
+    ]
+   ],
+   "accepted_as": "sheep"
+  },
+  {
+   "file": "candidates/image/sheep/Indigenous_smallholder_sheep_flock_grazing_at_Bensa_District_97f29b8c.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "sheep",
+     0.79
+    ],
+    [
+     "person",
+     0.773
+    ],
+    [
+     "person",
+     0.676
+    ],
+    [
+     "cow",
+     0.651
+    ],
+    [
+     "cow",
+     0.6
+    ],
+    [
+     "sheep",
+     0.586
+    ],
+    [
+     "cow",
+     0.583
+    ],
+    [
+     "sheep",
+     0.464
+    ],
+    [
+     "sheep",
+     0.455
+    ],
+    [
+     "sheep",
+     0.415
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/sheep/Sheep_flock_04bb58f4.jpg",
+   "case": "sheep",
+   "found": []
+  },
+  {
+   "file": "candidates/image/sheep/Morocco_-_Marrakech_-_sheep_flock_in_town_c14cf4fb.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "sheep",
+     0.777
+    ],
+    [
+     "sheep",
+     0.7
+    ],
+    [
+     "dog",
+     0.511
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/sheep/Irie_Ireland_129_sheep_flock_8a4e39ad.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "sheep",
+     0.927
+    ],
+    [
+     "sheep",
+     0.922
+    ],
+    [
+     "sheep",
+     0.91
+    ],
+    [
+     "sheep",
+     0.899
+    ],
+    [
+     "sheep",
+     0.895
+    ],
+    [
+     "sheep",
+     0.86
+    ],
+    [
+     "sheep",
+     0.855
+    ],
+    [
+     "sheep",
+     0.821
+    ],
+    [
+     "sheep",
+     0.789
+    ],
+    [
+     "sheep",
+     0.753
+    ]
+   ],
+   "accepted_as": "sheep"
+  },
+  {
+   "file": "candidates/image/sheep/Indifference_10_11_cc685181.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "sheep",
+     0.89
+    ],
+    [
+     "sheep",
+     0.882
+    ],
+    [
+     "sheep",
+     0.879
+    ],
+    [
+     "sheep",
+     0.818
+    ],
+    [
+     "sheep",
+     0.704
+    ],
+    [
+     "sheep",
+     0.641
+    ],
+    [
+     "sheep",
+     0.62
+    ],
+    [
+     "sheep",
+     0.581
+    ]
+   ],
+   "accepted_as": "sheep"
+  },
+  {
+   "file": "candidates/image/sheep/Great_Pyrenees_Sheep_Dog_Guarding_the_Flock_f44e03a4.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "monkey",
+     0.17
+    ],
+    [
+     "sheep",
+     0.946
+    ],
+    [
+     "dog",
+     0.891
+    ],
+    [
+     "sheep",
+     0.886
+    ],
+    [
+     "sheep",
+     0.751
+    ],
+    [
+     "sheep",
+     0.718
+    ],
+    [
+     "sheep",
+     0.645
+    ],
+    [
+     "sheep",
+     0.42
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/sheep/Sheep_112ba15d.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "sheep",
+     0.878
+    ],
+    [
+     "sheep",
+     0.843
+    ],
+    [
+     "sheep",
+     0.825
+    ],
+    [
+     "sheep",
+     0.818
+    ],
+    [
+     "sheep",
+     0.619
+    ],
+    [
+     "sheep",
+     0.537
+    ],
+    [
+     "sheep",
+     0.499
+    ],
+    [
+     "sheep",
+     0.429
+    ]
+   ],
+   "accepted_as": "sheep"
+  },
+  {
+   "file": "candidates/image/sheep/Flock_of_sheep_d77e9553.jpg",
+   "case": "sheep",
+   "found": [
+    [
+     "sheep",
+     0.786
+    ],
+    [
+     "sheep",
+     0.606
+    ],
+    [
+     "sheep",
+     0.561
+    ],
+    [
+     "sheep",
+     0.534
+    ],
+    [
+     "sheep",
+     0.531
+    ],
+    [
+     "sheep",
+     0.484
+    ],
+    [
+     "sheep",
+     0.415
+    ]
+   ],
+   "accepted_as": "sheep"
+  },
+  {
+   "file": "candidates/image/cow/Cow_32343d85.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "cow",
+     0.96
+    ],
+    [
+     "cow",
+     0.901
+    ],
+    [
+     "sheep",
+     0.715
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/cow/cow_58728228.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "cow",
+     0.955
+    ]
+   ],
+   "accepted_as": "cow"
+  },
+  {
+   "file": "candidates/image/cow/cow_7f902ebe.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "cow",
+     0.959
+    ]
+   ],
+   "accepted_as": "cow"
+  },
+  {
+   "file": "candidates/image/cow/cow_1c547ad2.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "cow",
+     0.967
+    ],
+    [
+     "cow",
+     0.562
+    ],
+    [
+     "cow",
+     0.542
+    ],
+    [
+     "cow",
+     0.455
+    ]
+   ],
+   "accepted_as": "cow"
+  },
+  {
+   "file": "candidates/image/cow/Cow_21fdad69.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "cow",
+     0.969
+    ]
+   ],
+   "accepted_as": "cow"
+  },
+  {
+   "file": "candidates/image/cow/Hello_Cow_78aa2970.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "cow",
+     0.946
+    ]
+   ],
+   "accepted_as": "cow"
+  },
+  {
+   "file": "candidates/image/cow/Cow_3990104b.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "cow",
+     0.974
+    ]
+   ],
+   "accepted_as": "cow"
+  },
+  {
+   "file": "candidates/image/cow/cow_ab35fa77.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "cow",
+     0.911
+    ],
+    [
+     "cow",
+     0.873
+    ]
+   ],
+   "accepted_as": "cow"
+  },
+  {
+   "file": "candidates/image/cow/Joe_Cow_8f3493f1.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "cow",
+     0.967
+    ],
+    [
+     "cow",
+     0.414
+    ]
+   ],
+   "accepted_as": "cow"
+  },
+  {
+   "file": "candidates/image/cow/Cows_4a262b15.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "cow",
+     0.888
+    ],
+    [
+     "cow",
+     0.878
+    ]
+   ],
+   "accepted_as": "cow"
+  },
+  {
+   "file": "candidates/image/cow/Cow_Family_a867b939.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "cow",
+     0.951
+    ],
+    [
+     "cow",
+     0.947
+    ],
+    [
+     "cow",
+     0.921
+    ],
+    [
+     "cow",
+     0.7
+    ]
+   ],
+   "accepted_as": "cow"
+  },
+  {
+   "file": "candidates/image/cow/Swiss_Cow_40d4c3c1.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "cow",
+     0.969
+    ]
+   ],
+   "accepted_as": "cow"
+  },
+  {
+   "file": "candidates/image/cow/Cow_Gibside_Tyne_and_Wear_72d88f0b.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "cow",
+     0.954
+    ]
+   ],
+   "accepted_as": "cow"
+  },
+  {
+   "file": "candidates/image/cow/Cow_Horns_e8aba047.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "cow",
+     0.904
+    ],
+    [
+     "cow",
+     0.856
+    ],
+    [
+     "dog",
+     0.705
+    ],
+    [
+     "cow",
+     0.679
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/cow/cows_7019cda9.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "cow",
+     0.958
+    ],
+    [
+     "cow",
+     0.755
+    ]
+   ],
+   "accepted_as": "cow"
+  },
+  {
+   "file": "candidates/image/cow/cow_38e92710.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "cow",
+     0.949
+    ]
+   ],
+   "accepted_as": "cow"
+  },
+  {
+   "file": "candidates/image/cow/cow_ae38f4cc.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "cow",
+     0.959
+    ]
+   ],
+   "accepted_as": "cow"
+  },
+  {
+   "file": "candidates/image/cow/cow_32289d5e.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "cow",
+     0.967
+    ]
+   ],
+   "accepted_as": "cow"
+  },
+  {
+   "file": "candidates/image/cow/Herd-Of-Cattle-Graze-in-a-Field_Summer__DSCF2712_392fbbef.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "cow",
+     0.825
+    ],
+    [
+     "cow",
+     0.818
+    ],
+    [
+     "cow",
+     0.808
+    ],
+    [
+     "cow",
+     0.764
+    ],
+    [
+     "cow",
+     0.761
+    ],
+    [
+     "cow",
+     0.754
+    ],
+    [
+     "cow",
+     0.725
+    ],
+    [
+     "cow",
+     0.643
+    ],
+    [
+     "cow",
+     0.488
+    ]
+   ],
+   "accepted_as": "cow"
+  },
+  {
+   "file": "candidates/image/cow/Cattle_grazing_in_Malborough_area_November_1974_a3540989.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "cow",
+     0.404
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/cow/Cattle_Graze_31f8f934.jpg",
+   "case": "cow",
+   "found": []
+  },
+  {
+   "file": "candidates/image/cow/Cattle_Grazing_Perennial._Ubon_Stylo._Tropical_Seeds._a8d36c3b.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "cow",
+     0.907
+    ],
+    [
+     "cow",
+     0.883
+    ],
+    [
+     "cow",
+     0.703
+    ]
+   ],
+   "accepted_as": "cow"
+  },
+  {
+   "file": "candidates/image/cow/Cattle_Grazing_59f75dcf.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "horse",
+     0.551
+    ],
+    [
+     "cow",
+     0.425
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/cow/Cattle_grazing_Colorado_14ers_eastern_Sangre_de_Cristos_22d70d26.jpg",
+   "case": "cow",
+   "found": []
+  },
+  {
+   "file": "candidates/image/cow/Cattle_grazing_in_the_open_near_a_small_stream_on_the_Santa__faafc0da.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "sheep",
+     0.706
+    ],
+    [
+     "cow",
+     0.696
+    ],
+    [
+     "cow",
+     0.675
+    ],
+    [
+     "cow",
+     0.675
+    ],
+    [
+     "cow",
+     0.581
+    ],
+    [
+     "cow",
+     0.43
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/cow/Cattle_Grazing_on_the_Crooked_River_National_Grassland-Ochoc_d76c0755.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "cow",
+     0.925
+    ],
+    [
+     "cow",
+     0.886
+    ],
+    [
+     "horse",
+     0.842
+    ],
+    [
+     "cow",
+     0.817
+    ],
+    [
+     "person",
+     0.78
+    ],
+    [
+     "cow",
+     0.708
+    ],
+    [
+     "cow",
+     0.645
+    ],
+    [
+     "cow",
+     0.608
+    ],
+    [
+     "cow",
+     0.59
+    ],
+    [
+     "cow",
+     0.435
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/cow/Cattle_grazing_8f3603ed.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "cow",
+     0.885
+    ],
+    [
+     "cow",
+     0.88
+    ],
+    [
+     "cow",
+     0.826
+    ],
+    [
+     "cow",
+     0.818
+    ],
+    [
+     "cow",
+     0.713
+    ],
+    [
+     "cow",
+     0.691
+    ],
+    [
+     "cow",
+     0.615
+    ]
+   ],
+   "accepted_as": "cow"
+  },
+  {
+   "file": "candidates/image/cow/Cattle_Grazing_and_Wild_Geese_at_Vernal_Pool_c167c77d.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "cow",
+     0.832
+    ],
+    [
+     "cow",
+     0.734
+    ],
+    [
+     "cow",
+     0.73
+    ],
+    [
+     "cow",
+     0.589
+    ]
+   ],
+   "accepted_as": "cow"
+  },
+  {
+   "file": "candidates/image/cow/Herd_of_cattle_grazing_on_the_Santa_Margarita_Ranch_San_Dieg_3d05f50a.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "cow",
+     0.435
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/cow/Cattle_grazing_at_Tenterfield-1__730a6509.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "cow",
+     0.931
+    ],
+    [
+     "cow",
+     0.929
+    ],
+    [
+     "cow",
+     0.915
+    ],
+    [
+     "cow",
+     0.897
+    ],
+    [
+     "cow",
+     0.792
+    ],
+    [
+     "cow",
+     0.784
+    ],
+    [
+     "cow",
+     0.741
+    ],
+    [
+     "cow",
+     0.457
+    ]
+   ],
+   "accepted_as": "cow"
+  },
+  {
+   "file": "candidates/image/cow/Cattle_grazing_near_Texas_and_New_Orleans_Railroad_bridge_Co_2a272126.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "horse",
+     0.505
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/cow/Cattle_grazing_on_rangeland_east_of_Steens_Mountain_0b5d4791.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "cow",
+     0.835
+    ]
+   ],
+   "accepted_as": "cow"
+  },
+  {
+   "file": "candidates/image/cow/Cattle_grazing_260d9cec.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "cow",
+     0.938
+    ],
+    [
+     "cow",
+     0.902
+    ],
+    [
+     "cow",
+     0.869
+    ],
+    [
+     "cow",
+     0.757
+    ],
+    [
+     "cow",
+     0.445
+    ]
+   ],
+   "accepted_as": "cow"
+  },
+  {
+   "file": "candidates/image/cow/Cattle_grazing_beside_the_ground_cb8b9b27.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "cow",
+     0.93
+    ],
+    [
+     "cow",
+     0.878
+    ],
+    [
+     "cow",
+     0.856
+    ],
+    [
+     "cow",
+     0.819
+    ],
+    [
+     "cow",
+     0.818
+    ],
+    [
+     "cow",
+     0.806
+    ],
+    [
+     "cow",
+     0.776
+    ],
+    [
+     "cow",
+     0.441
+    ]
+   ],
+   "accepted_as": "cow"
+  },
+  {
+   "file": "candidates/image/cow/Cattle_grazing_on_Steens_Mountain_db0b599e.jpg",
+   "case": "cow",
+   "found": []
+  },
+  {
+   "file": "candidates/image/cow/Cattle_grazing_on_Steens_Mountain_848a01d9.jpg",
+   "case": "cow",
+   "found": [
+    [
+     "cow",
+     0.773
+    ]
+   ],
+   "accepted_as": "cow"
+  },
+  {
+   "file": "candidates/image/horse/Arabian_horse_freestock_read_description__88c65880.jpg",
+   "case": "horse",
+   "found": [
+    [
+     "horse",
+     0.944
+    ]
+   ],
+   "accepted_as": "horse"
+  },
+  {
+   "file": "candidates/image/horse/Arabian_horse_freestock_read_description__a733fdc3.jpg",
+   "case": "horse",
+   "found": [
+    [
+     "horse",
+     0.949
+    ]
+   ],
+   "accepted_as": "horse"
+  },
+  {
+   "file": "candidates/image/horse/Arabian_horse_freestock_read_description__d685c0e9.jpg",
+   "case": "horse",
+   "found": [
+    [
+     "horse",
+     0.949
+    ]
+   ],
+   "accepted_as": "horse"
+  },
+  {
+   "file": "candidates/image/horse/Arabian_horse_freestock_read_description__1bffb10e.jpg",
+   "case": "horse",
+   "found": [
+    [
+     "horse",
+     0.949
+    ]
+   ],
+   "accepted_as": "horse"
+  },
+  {
+   "file": "candidates/image/horse/Arabian_horse_freestock_read_description__1a1d99fe.jpg",
+   "case": "horse",
+   "found": [
+    [
+     "horse",
+     0.957
+    ]
+   ],
+   "accepted_as": "horse"
+  },
+  {
+   "file": "candidates/image/horse/Arabian_horse_freestock_read_description__0e153779.jpg",
+   "case": "horse",
+   "found": [
+    [
+     "horse",
+     0.946
+    ]
+   ],
+   "accepted_as": "horse"
+  },
+  {
+   "file": "candidates/image/horse/Arabian_horse_ddfeacba.jpg",
+   "case": "horse",
+   "found": [
+    [
+     "horse",
+     0.933
+    ]
+   ],
+   "accepted_as": "horse"
+  },
+  {
+   "file": "candidates/image/horse/Arabian_horse_bd0438bf.jpg",
+   "case": "horse",
+   "found": [
+    [
+     "horse",
+     0.883
+    ],
+    [
+     "person",
+     0.786
+    ],
+    [
+     "person",
+     0.467
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/horse/small_arabian_horse_e524a4e4.jpg",
+   "case": "horse",
+   "found": [
+    [
+     "horse",
+     0.955
+    ]
+   ],
+   "accepted_as": "horse"
+  },
+  {
+   "file": "candidates/image/horse/Arabian_horse_shade_drawing_ccb3c122.jpg",
+   "case": "horse",
+   "found": [
+    [
+     "horse",
+     0.634
+    ]
+   ],
+   "accepted_as": "horse"
+  },
+  {
+   "file": "candidates/image/horse/Arabian_horse_shade_drawing_1927f769.jpg",
+   "case": "horse",
+   "found": [
+    [
+     "horse",
+     0.775
+    ]
+   ],
+   "accepted_as": "horse"
+  },
+  {
+   "file": "candidates/image/horse/Arabian_horses_at_Maybach_State_Stud_37c75349.jpg",
+   "case": "horse",
+   "found": [
+    [
+     "horse",
+     0.9
+    ],
+    [
+     "horse",
+     0.897
+    ],
+    [
+     "horse",
+     0.894
+    ],
+    [
+     "horse",
+     0.892
+    ],
+    [
+     "horse",
+     0.857
+    ],
+    [
+     "horse",
+     0.781
+    ]
+   ],
+   "accepted_as": "horse"
+  },
+  {
+   "file": "candidates/image/horse/Al_Khaledia_Arabian_Horse_Festival_bcd95ef7.jpg",
+   "case": "horse",
+   "found": [
+    [
+     "horse",
+     0.953
+    ],
+    [
+     "person",
+     0.898
+    ],
+    [
+     "person",
+     0.867
+    ],
+    [
+     "person",
+     0.863
+    ],
+    [
+     "person",
+     0.803
+    ],
+    [
+     "person",
+     0.407
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/horse/Arabian_Horse_Aberford_e59bd47d.jpg",
+   "case": "horse",
+   "found": []
+  },
+  {
+   "file": "candidates/image/horse/Arabian_Horse_d693e72e.jpg",
+   "case": "horse",
+   "found": [
+    [
+     "horse",
+     0.542
+    ],
+    [
+     "horse",
+     0.436
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/horse/Arabian_Horse_a323bac7.jpg",
+   "case": "horse",
+   "found": [
+    [
+     "horse",
+     0.562
+    ]
+   ],
+   "accepted_as": "horse"
+  },
+  {
+   "file": "candidates/image/horse/Al_Khaledia_Arabian_Horse_Festival_2781eac2.jpg",
+   "case": "horse",
+   "found": [
+    [
+     "horse",
+     0.94
+    ],
+    [
+     "person",
+     0.503
+    ],
+    [
+     "person",
+     0.463
+    ],
+    [
+     "horse",
+     0.408
+    ],
+    [
+     "person",
+     0.4
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/horse/Al_Khaledia_Arabian_Horse_Festival_93ce4561.jpg",
+   "case": "horse",
+   "found": [
+    [
+     "horse",
+     0.954
+    ],
+    [
+     "horse",
+     0.942
+    ],
+    [
+     "person",
+     0.878
+    ],
+    [
+     "person",
+     0.841
+    ],
+    [
+     "person",
+     0.837
+    ],
+    [
+     "person",
+     0.515
+    ],
+    [
+     "person",
+     0.445
+    ],
+    [
+     "person",
+     0.545
+    ],
+    [
+     "person",
+     0.504
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/horse/GOC_Tring_072_Horse_field_78cc60c2.jpg",
+   "case": "horse",
+   "found": [
+    [
+     "horse",
+     0.865
+    ],
+    [
+     "horse",
+     0.783
+    ],
+    [
+     "horse",
+     0.765
+    ],
+    [
+     "horse",
+     0.702
+    ],
+    [
+     "person",
+     0.515
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/horse/4th_LIGHT_HORSE_FIELD_AMBULANCE_AUSTRALIAN_INFANTRY_FORCES_-_73442159.jpg",
+   "case": "horse",
+   "found": [
+    [
+     "horse",
+     0.499
+    ],
+    [
+     "horse",
+     0.458
+    ],
+    [
+     "horse",
+     0.431
+    ],
+    [
+     "person",
+     0.431
+    ],
+    [
+     "horse",
+     0.403
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/horse/GOC_Rickmansworth_Harefield_071_Horse_field_0b761ee3.jpg",
+   "case": "horse",
+   "found": [
+    [
+     "horse",
+     0.924
+    ],
+    [
+     "horse",
+     0.896
+    ],
+    [
+     "horse",
+     0.869
+    ],
+    [
+     "horse",
+     0.83
+    ],
+    [
+     "horse",
+     0.815
+    ],
+    [
+     "horse",
+     0.759
+    ],
+    [
+     "horse",
+     0.726
+    ],
+    [
+     "horse",
+     0.694
+    ],
+    [
+     "horse",
+     0.652
+    ]
+   ],
+   "accepted_as": "horse"
+  },
+  {
+   "file": "candidates/image/horse/4th_LIGHT_HORSE_FIELD_AMBULANCE_AUSTRALIAN_INFANTRY_FORCES_-_2c39de09.jpg",
+   "case": "horse",
+   "found": [
+    [
+     "horse",
+     0.699
+    ],
+    [
+     "horse",
+     0.502
+    ],
+    [
+     "person",
+     0.437
+    ],
+    [
+     "horse",
+     0.435
+    ],
+    [
+     "horse",
+     0.401
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/horse/4th_LIGHT_HORSE_FIELD_AMBULANCE_AUSTRALIAN_INFANTRY_FORCES_-_2b8cb5ff.jpg",
+   "case": "horse",
+   "found": []
+  },
+  {
+   "file": "candidates/image/horse/160602-horses-field-sunset-evening.jpg_f2f4a888.jpg",
+   "case": "horse",
+   "found": [
+    [
+     "horse",
+     0.504
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/horse/Horse_Fields_Brownsea_Island_c5720263.jpg",
+   "case": "horse",
+   "found": [
+    [
+     "person",
+     0.908
+    ],
+    [
+     "person",
+     0.888
+    ],
+    [
+     "person",
+     0.821
+    ],
+    [
+     "person",
+     0.677
+    ],
+    [
+     "person",
+     0.65
+    ],
+    [
+     "person",
+     0.51
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/horse/_horses_fields_outdoors_kilkenny_countryside_september_2014_42a5bd7d.jpg",
+   "case": "horse",
+   "found": [
+    [
+     "horse",
+     0.897
+    ],
+    [
+     "horse",
+     0.834
+    ]
+   ],
+   "accepted_as": "horse"
+  },
+  {
+   "file": "candidates/image/horse/Polyg._bistorta_flowers_Cwmbach_horse_field_Aberdare_July_19_523cd7ce.jpg",
+   "case": "horse",
+   "found": []
+  },
+  {
+   "file": "candidates/image/horse/Alchemilla_glabra._Cwmbach_horse_field._July_1985_ea24db27.jpg",
+   "case": "horse",
+   "found": []
+  },
+  {
+   "file": "candidates/image/horse/Horse_Fields_Brownsea_Island_06ef311b.jpg",
+   "case": "horse",
+   "found": []
+  },
+  {
+   "file": "candidates/image/horse/Horse_Field_a3b27307.jpg",
+   "case": "horse",
+   "found": []
+  },
+  {
+   "file": "candidates/image/horse/Horse_fields_at_Hollins_U_Sarah_s_Graduation_5b19a21e.jpg",
+   "case": "horse",
+   "found": []
+  },
+  {
+   "file": "candidates/image/horse/Horse_fields_at_Hollins_U_Sarah_s_Graduation_ed5a5c12.jpg",
+   "case": "horse",
+   "found": [
+    [
+     "horse",
+     0.904
+    ],
+    [
+     "horse",
+     0.856
+    ],
+    [
+     "horse",
+     0.829
+    ]
+   ],
+   "accepted_as": "horse"
+  },
+  {
+   "file": "candidates/image/horse/Horse_Fields_Brownsea_Island_b31200fb.jpg",
+   "case": "horse",
+   "found": [
+    [
+     "person",
+     0.588
+    ],
+    [
+     "person",
+     0.564
+    ],
+    [
+     "person",
+     0.498
+    ],
+    [
+     "person",
+     0.452
+    ],
+    [
+     "person",
+     0.424
+    ],
+    [
+     "person",
+     0.423
+    ],
+    [
+     "person",
+     0.403
+    ],
+    [
+     "person",
+     0.623
+    ],
+    [
+     "person",
+     0.564
+    ],
+    [
+     "person",
+     0.538
+    ],
+    [
+     "person",
+     0.514
+    ],
+    [
+     "person",
+     0.434
+    ],
+    [
+     "person",
+     0.412
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/horse/Wild_Irises_by_the_brook_on_the_edge_of_the_horse_field._1daf3c98.jpg",
+   "case": "horse",
+   "found": []
+  },
+  {
+   "file": "candidates/image/horse/Horse_fields_at_Hollins_U_Sarah_s_Graduation_29b908f1.jpg",
+   "case": "horse",
+   "found": [
+    [
+     "horse",
+     0.858
+    ],
+    [
+     "horse",
+     0.768
+    ],
+    [
+     "horse",
+     0.704
+    ]
+   ],
+   "accepted_as": "horse"
+  },
+  {
+   "file": "candidates/image/horse/Horse_fields_at_Hollins_U_Sarah_s_Graduation_8ad6e552.jpg",
+   "case": "horse",
+   "found": [
+    [
+     "horse",
+     0.859
+    ],
+    [
+     "horse",
+     0.72
+    ]
+   ],
+   "accepted_as": "horse"
+  },
+  {
+   "file": "candidates/image/dog/Dog_dd2b5a75.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "monkey",
+     0.716
+    ],
+    [
+     "dog",
+     0.973
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/dog/A_dog_5e313765.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "dog",
+     0.942
+    ]
+   ],
+   "accepted_as": "dog"
+  },
+  {
+   "file": "candidates/image/dog/dog_3fa11800.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "dog",
+     0.938
+    ]
+   ],
+   "accepted_as": "dog"
+  },
+  {
+   "file": "candidates/image/dog/Dog_19e2e417.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "dog",
+     0.777
+    ]
+   ],
+   "accepted_as": "dog"
+  },
+  {
+   "file": "candidates/image/dog/dog_f0ec92e5.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "dog",
+     0.95
+    ]
+   ],
+   "accepted_as": "dog"
+  },
+  {
+   "file": "candidates/image/dog/dog_2103a0c5.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "monkey",
+     0.277
+    ],
+    [
+     "dog",
+     0.667
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/dog/Pet_Dog_b2648677.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "dog",
+     0.96
+    ]
+   ],
+   "accepted_as": "dog"
+  },
+  {
+   "file": "candidates/image/dog/Soppy_Dog_9dde58f1.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "monkey",
+     0.75
+    ],
+    [
+     "dog",
+     0.921
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/dog/my_dogs_8f562c74.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "dog",
+     0.951
+    ],
+    [
+     "dog",
+     0.599
+    ]
+   ],
+   "accepted_as": "dog"
+  },
+  {
+   "file": "candidates/image/dog/dog_6f79c06b.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "dog",
+     0.933
+    ]
+   ],
+   "accepted_as": "dog"
+  },
+  {
+   "file": "candidates/image/dog/dog_3d96348f.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "dog",
+     0.974
+    ]
+   ],
+   "accepted_as": "dog"
+  },
+  {
+   "file": "candidates/image/dog/Bindy_-_the_sniffer_dog_093d34df.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "dog",
+     0.959
+    ]
+   ],
+   "accepted_as": "dog"
+  },
+  {
+   "file": "candidates/image/dog/dog_94435177.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "monkey",
+     0.711
+    ],
+    [
+     "dog",
+     0.961
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/dog/Dog_60a4698d.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "dog",
+     0.952
+    ]
+   ],
+   "accepted_as": "dog"
+  },
+  {
+   "file": "candidates/image/dog/Dog_5c3a8fa6.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "dog",
+     0.952
+    ]
+   ],
+   "accepted_as": "dog"
+  },
+  {
+   "file": "candidates/image/dog/Dogs_013_2f6c1be8.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "dog",
+     0.812
+    ]
+   ],
+   "accepted_as": "dog"
+  },
+  {
+   "file": "candidates/image/dog/Dogs_746fb7dd.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "dog",
+     0.939
+    ],
+    [
+     "person",
+     0.905
+    ],
+    [
+     "dog",
+     0.901
+    ],
+    [
+     "person",
+     0.879
+    ],
+    [
+     "person",
+     0.606
+    ],
+    [
+     "person",
+     0.54
+    ],
+    [
+     "person",
+     0.484
+    ],
+    [
+     "person",
+     0.455
+    ],
+    [
+     "person",
+     0.555
+    ],
+    [
+     "person",
+     0.52
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/dog/Dogs_c32f7a59.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "dog",
+     0.964
+    ]
+   ],
+   "accepted_as": "dog"
+  },
+  {
+   "file": "candidates/image/dog/Alert_saluki_dog_b47a7e81.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "dog",
+     0.907
+    ],
+    [
+     "person",
+     0.581
+    ],
+    [
+     "dog",
+     0.481
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/dog/Shy_saluki_dog_0d780f14.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "dog",
+     0.909
+    ],
+    [
+     "person",
+     0.782
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/dog/Stephan_Tual_and_a_Saluki_Dog_b29aa838.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "cow",
+     0.771
+    ],
+    [
+     "person",
+     0.678
+    ],
+    [
+     "person",
+     0.437
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/dog/Beautiful_Saluki_713ed9d6.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "dog",
+     0.831
+    ]
+   ],
+   "accepted_as": "dog"
+  },
+  {
+   "file": "candidates/image/dog/Beautiful_Saluki_470823e6.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "dog",
+     0.948
+    ]
+   ],
+   "accepted_as": "dog"
+  },
+  {
+   "file": "candidates/image/dog/Saluki_0554ff1a.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "dog",
+     0.819
+    ],
+    [
+     "person",
+     0.742
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/dog/saluki_puppy_ee155671.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "dog",
+     0.867
+    ]
+   ],
+   "accepted_as": "dog"
+  },
+  {
+   "file": "candidates/image/dog/Beautiful_Saluki_a30b87c6.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "dog",
+     0.94
+    ]
+   ],
+   "accepted_as": "dog"
+  },
+  {
+   "file": "candidates/image/dog/Beautiful_Saluki_487471ac.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "dog",
+     0.951
+    ],
+    [
+     "person",
+     0.743
+    ],
+    [
+     "person",
+     0.401
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/dog/Beautiful_Saluki_250ce450.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "dog",
+     0.949
+    ]
+   ],
+   "accepted_as": "dog"
+  },
+  {
+   "file": "candidates/image/dog/Beautiful_Saluki_ab18f4d7.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "dog",
+     0.933
+    ]
+   ],
+   "accepted_as": "dog"
+  },
+  {
+   "file": "candidates/image/dog/digger_f778ba6a.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "dog",
+     0.935
+    ]
+   ],
+   "accepted_as": "dog"
+  },
+  {
+   "file": "candidates/image/dog/Beautiful_Saluki_6d3cdc94.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "dog",
+     0.945
+    ]
+   ],
+   "accepted_as": "dog"
+  },
+  {
+   "file": "candidates/image/dog/zzzzz_e6ccb0b1.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "monkey",
+     0.771
+    ],
+    [
+     "dog",
+     0.757
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/dog/A_beautiful_dog_503cf232.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "dog",
+     0.937
+    ]
+   ],
+   "accepted_as": "dog"
+  },
+  {
+   "file": "candidates/image/dog/digger_jumping_65ddfdd0.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "dog",
+     0.67
+    ]
+   ],
+   "accepted_as": "dog"
+  },
+  {
+   "file": "candidates/image/dog/Badly_behaved_dog_7dd5826c.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "dog",
+     0.943
+    ],
+    [
+     "person",
+     0.916
+    ],
+    [
+     "person",
+     0.911
+    ],
+    [
+     "person",
+     0.695
+    ],
+    [
+     "person",
+     0.649
+    ],
+    [
+     "person",
+     0.562
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/dog/Salukis-14-GCH-Gemini_Julia_02_1d5cb9c1.jpg",
+   "case": "dog",
+   "found": [
+    [
+     "person",
+     0.907
+    ],
+    [
+     "person",
+     0.871
+    ],
+    [
+     "horse",
+     0.817
+    ],
+    [
+     "dog",
+     0.812
+    ],
+    [
+     "person",
+     0.791
+    ],
+    [
+     "person",
+     0.722
+    ],
+    [
+     "person",
+     0.65
+    ],
+    [
+     "person",
+     0.588
+    ],
+    [
+     "person",
+     0.716
+    ],
+    [
+     "person",
+     0.686
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/person/In_Farmer_s_Fields..._f5041325.jpg",
+   "case": "person",
+   "found": []
+  },
+  {
+   "file": "candidates/image/person/Farmer_s_Field_Shop_e21fd0c9.jpg",
+   "case": "person",
+   "found": []
+  },
+  {
+   "file": "candidates/image/person/Norway_-_Children_at_play_in_a_farmer_s_field_before_terrace_40e4ffc2.jpg",
+   "case": "person",
+   "found": [
+    [
+     "person",
+     0.745
+    ],
+    [
+     "person",
+     0.703
+    ],
+    [
+     "person",
+     0.616
+    ],
+    [
+     "person",
+     0.523
+    ],
+    [
+     "person",
+     0.454
+    ],
+    [
+     "person",
+     0.432
+    ],
+    [
+     "person",
+     0.422
+    ]
+   ],
+   "accepted_as": "person"
+  },
+  {
+   "file": "candidates/image/person/Norway_-_Children_at_play_in_a_farmer_s_field_before_terrace_ea625c64.jpg",
+   "case": "person",
+   "found": [
+    [
+     "person",
+     0.822
+    ],
+    [
+     "person",
+     0.679
+    ],
+    [
+     "person",
+     0.641
+    ],
+    [
+     "person",
+     0.616
+    ],
+    [
+     "person",
+     0.586
+    ],
+    [
+     "person",
+     0.574
+    ],
+    [
+     "person",
+     0.528
+    ]
+   ],
+   "accepted_as": "person"
+  },
+  {
+   "file": "candidates/image/person/21_52_-_This_is_in_a_farmers_field_fd818fbc.jpg",
+   "case": "person",
+   "found": [
+    [
+     "person",
+     0.958
+    ]
+   ],
+   "accepted_as": "person"
+  },
+  {
+   "file": "candidates/image/person/Farmer_s_Field_1799f374.jpg",
+   "case": "person",
+   "found": []
+  },
+  {
+   "file": "candidates/image/person/Ag_Academy_Farm_Security_Admnistration_county_supervisor_at__d982930d.jpg",
+   "case": "person",
+   "found": [
+    [
+     "person",
+     0.748
+    ],
+    [
+     "person",
+     0.684
+    ],
+    [
+     "person",
+     0.669
+    ],
+    [
+     "person",
+     0.54
+    ],
+    [
+     "person",
+     0.509
+    ],
+    [
+     "person",
+     0.438
+    ],
+    [
+     "person",
+     0.401
+    ]
+   ],
+   "accepted_as": "person"
+  },
+  {
+   "file": "candidates/image/person/Farmer_s_Fields_182682a7.jpg",
+   "case": "person",
+   "found": []
+  },
+  {
+   "file": "candidates/image/person/Waterloo_farmer_s_field_72323132.jpg",
+   "case": "person",
+   "found": []
+  },
+  {
+   "file": "candidates/image/person/Rural_farmer_s_fields_trees_and_hills_a_little_valley_Nepal_15c5560f.jpg",
+   "case": "person",
+   "found": []
+  },
+  {
+   "file": "candidates/image/person/Mt_Cheam_beyond_the_Farmer_s_Field_MG_3620_99b10510.jpg",
+   "case": "person",
+   "found": []
+  },
+  {
+   "file": "candidates/image/person/Childrens_wellies_in_farmers_field_1c498d69.jpg",
+   "case": "person",
+   "found": [
+    [
+     "person",
+     0.832
+    ],
+    [
+     "person",
+     0.533
+    ]
+   ],
+   "accepted_as": "person"
+  },
+  {
+   "file": "candidates/image/person/Farmers_Field_Sunset_73de6644.jpg",
+   "case": "person",
+   "found": []
+  },
+  {
+   "file": "candidates/image/person/Farmers_Field_40442571.jpg",
+   "case": "person",
+   "found": []
+  },
+  {
+   "file": "candidates/image/person/Flint_arrowhead_farmer_s_field_near_Glenford_Ohio_USA_28_79d91b2c.jpg",
+   "case": "person",
+   "found": []
+  },
+  {
+   "file": "candidates/image/person/Fall_Colors_Farmers_Field_75dca982.jpg",
+   "case": "person",
+   "found": [
+    [
+     "monkey",
+     0.186
+    ],
+    [
+     "monkey",
+     0.178
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/person/Crop_Cutting_Survey_In_A_Farmers_Field__1fc0f1d2.jpg",
+   "case": "person",
+   "found": [
+    [
+     "person",
+     0.863
+    ],
+    [
+     "person",
+     0.761
+    ]
+   ],
+   "accepted_as": "person"
+  },
+  {
+   "file": "candidates/image/person/Flint_arrowhead_farmer_s_field_near_Glenford_Ohio_USA_16_542f9836.jpg",
+   "case": "person",
+   "found": []
+  },
+  {
+   "file": "candidates/image/person/Man_walking_108a83a6.jpg",
+   "case": "person",
+   "found": [
+    [
+     "person",
+     0.822
+    ]
+   ],
+   "accepted_as": "person"
+  },
+  {
+   "file": "candidates/image/person/Young_man_walks_down_a_lake-side_dock_8847c17e.jpg",
+   "case": "person",
+   "found": [
+    [
+     "person",
+     0.909
+    ]
+   ],
+   "accepted_as": "person"
+  },
+  {
+   "file": "candidates/image/person/Man_walking_d45936f9.jpg",
+   "case": "person",
+   "found": [
+    [
+     "person",
+     0.866
+    ]
+   ],
+   "accepted_as": "person"
+  },
+  {
+   "file": "candidates/image/person/tired_man_walking_30b73f05.jpg",
+   "case": "person",
+   "found": [
+    [
+     "person",
+     0.926
+    ],
+    [
+     "person",
+     0.881
+    ],
+    [
+     "person",
+     0.855
+    ],
+    [
+     "person",
+     0.805
+    ]
+   ],
+   "accepted_as": "person"
+  },
+  {
+   "file": "candidates/image/person/Ford_Park_Old_Man_Walks_Redlands_CA_7-12_d0501709.jpg",
+   "case": "person",
+   "found": [
+    [
+     "person",
+     0.815
+    ]
+   ],
+   "accepted_as": "person"
+  },
+  {
+   "file": "candidates/image/person/Man_walking_at_sunset_-_Helsinki_Finland_-_Color_street_phot_f2da9653.jpg",
+   "case": "person",
+   "found": [
+    [
+     "person",
+     0.602
+    ],
+    [
+     "person",
+     0.564
+    ],
+    [
+     "person",
+     0.507
+    ],
+    [
+     "person",
+     0.412
+    ]
+   ],
+   "accepted_as": "person"
+  },
+  {
+   "file": "candidates/image/person/man_walking_to_the_sky_318d31af.jpg",
+   "case": "person",
+   "found": [
+    [
+     "person",
+     0.886
+    ]
+   ],
+   "accepted_as": "person"
+  },
+  {
+   "file": "candidates/image/person/Muscle_Man_Walk_Sign_a8626211.jpg",
+   "case": "person",
+   "found": [
+    [
+     "person",
+     0.863
+    ],
+    [
+     "person",
+     0.588
+    ]
+   ],
+   "accepted_as": "person"
+  },
+  {
+   "file": "candidates/image/person/man_walking_to_the_sky_e3bc74d2.jpg",
+   "case": "person",
+   "found": [
+    [
+     "person",
+     0.816
+    ],
+    [
+     "person",
+     0.456
+    ]
+   ],
+   "accepted_as": "person"
+  },
+  {
+   "file": "candidates/image/person/Man_walking_on_Riis_Beach_in_New_York_City_f9d9805b.jpg",
+   "case": "person",
+   "found": [
+    [
+     "person",
+     0.901
+    ],
+    [
+     "person",
+     0.897
+    ],
+    [
+     "person",
+     0.895
+    ],
+    [
+     "person",
+     0.792
+    ],
+    [
+     "person",
+     0.741
+    ],
+    [
+     "person",
+     0.417
+    ],
+    [
+     "person",
+     0.543
+    ],
+    [
+     "person",
+     0.482
+    ]
+   ],
+   "accepted_as": "person"
+  },
+  {
+   "file": "candidates/image/person/German_man_walking_down_a_wooded_path_436911cf.jpg",
+   "case": "person",
+   "found": [
+    [
+     "person",
+     0.936
+    ]
+   ],
+   "accepted_as": "person"
+  },
+  {
+   "file": "candidates/image/person/A_man_walking_at_night_-_London_England_-_Black_and_white_st_fbde58f4.jpg",
+   "case": "person",
+   "found": [
+    [
+     "person",
+     0.852
+    ],
+    [
+     "person",
+     0.715
+    ],
+    [
+     "person",
+     0.43
+    ],
+    [
+     "person",
+     0.412
+    ]
+   ],
+   "accepted_as": "person"
+  },
+  {
+   "file": "candidates/image/person/Ford_Park_Old_Man_Walks_Redlands_CA_7-12_e12be08e.jpg",
+   "case": "person",
+   "found": [
+    [
+     "person",
+     0.92
+    ]
+   ],
+   "accepted_as": "person"
+  },
+  {
+   "file": "candidates/image/person/man-walking-dog.jpg_f89cdb8f.jpg",
+   "case": "person",
+   "found": [
+    [
+     "person",
+     0.904
+    ],
+    [
+     "dog",
+     0.859
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/person/A_man_walks_down_the_street_wearing_a_plaid_shirt_and_a_back_1903cc23.jpg",
+   "case": "person",
+   "found": [
+    [
+     "person",
+     0.927
+    ],
+    [
+     "person",
+     0.919
+    ],
+    [
+     "person",
+     0.888
+    ],
+    [
+     "person",
+     0.846
+    ],
+    [
+     "person",
+     0.844
+    ],
+    [
+     "person",
+     0.828
+    ],
+    [
+     "person",
+     0.792
+    ],
+    [
+     "person",
+     0.71
+    ],
+    [
+     "person",
+     0.421
+    ],
+    [
+     "person",
+     0.429
+    ]
+   ],
+   "accepted_as": "person"
+  },
+  {
+   "file": "candidates/image/person/Little_man_walking_bba59ddb.jpg",
+   "case": "person",
+   "found": [
+    [
+     "person",
+     0.886
+    ]
+   ],
+   "accepted_as": "person"
+  },
+  {
+   "file": "candidates/image/person/_How_many_roads_must_a_man_walk_down_..._._Before_you_call_h_2652bb2c.jpg",
+   "case": "person",
+   "found": []
+  },
+  {
+   "file": "candidates/image/person/Man_walking_by_the_Zoo_Bar_526_Queen_Street_West_28dd6712.jpg",
+   "case": "person",
+   "found": [
+    [
+     "person",
+     0.793
+    ],
+    [
+     "person",
+     0.588
+    ]
+   ],
+   "accepted_as": "person"
+  },
+  {
+   "file": "candidates/image/empty/Farm_Field_7165dbdd.jpg",
+   "case": "empty",
+   "found": [
+    [
+     "monkey",
+     0.33
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/empty/Farm_Fields_Equipment_3810131c.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/Farm_Fields_2__5a267236.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/Farm_Fields_1__469ae830.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/Farm_Field_Tree_Line_Mono_89a9d5b3.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/Farm_Fields_3__89f4d995.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/farm-field-boat-HDR.jpg_8cf36ab6.jpg",
+   "case": "empty",
+   "found": [
+    [
+     "bird",
+     0.369
+    ],
+    [
+     "bird",
+     0.315
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/empty/Farm_Field_78fc03ea.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/Farm_Field_ad4f17e2.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/Farm_Fields_439c7bf4.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/Mountain_range_farm_fields_and_factory_cebed939.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/Farm_field_in_Virginia_near_Monticello_19aefa3a.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/Farm_Fields_of_Royse_City_9a032d0b.jpg",
+   "case": "empty",
+   "found": [
+    [
+     "sheep",
+     0.735
+    ],
+    [
+     "sheep",
+     0.732
+    ],
+    [
+     "sheep",
+     0.714
+    ],
+    [
+     "sheep",
+     0.675
+    ],
+    [
+     "sheep",
+     0.64
+    ],
+    [
+     "sheep",
+     0.635
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/empty/Farm_Field_259aa52b.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/Farm_Field_Minimalism_e84fa6e9.jpg",
+   "case": "empty",
+   "found": [
+    [
+     "monkey",
+     0.152
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/empty/Farm_Fields_9239a73b.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/Strip-farming_fields_at_harvest_time_on_the_outskirts_of_Let_03662db9.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/Farm_Fields_-_2_81ba011e.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/date_palm_farm_85341f06.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/Date_palm_farm_Israel_nr_Jordan_efbf93ae.jpg",
+   "case": "empty",
+   "found": [
+    [
+     "sheep",
+     0.477
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/empty/Date_palms_add15c62.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/Palm_tree_date_farm_La_Paz_Baja_California_Sur_Mexico_5f0e7b0e.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/Agriculture_in_Extreme_Environments_-_Irrigation_channel_for_8a225dea.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/Veritz_Farm_near_Peachester_Date_Palms_Orange_Trees_c_1899_f91776c3.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/saudi_date_farm_ef967799.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/Dates_2a38e434.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/Dorothea_Lange_Date_palms_Coachella_Valley_California_1937_607aa843.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/Date_Palms_518987b8.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/The_Casino_Monte_Carlo_Monaco_circa_1900_de7df320.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/The_Casino_Monte_Carlo_Monaco_circa_1900_6962305d.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/Palm_Tree_-_Farm_8fbce82a.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/296539_Fontana_Swimming_Pool_digital_copy_1_of_9__3376443d.jpg",
+   "case": "empty",
+   "found": [
+    [
+     "person",
+     0.461
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/empty/China_Ranch_Date_Farm_635703ad.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/China_Ranch_Date_Farm_e50baa23.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/Coahuilla_Indians_cultivating_their_land_at_Torres_east_of_P_8f572044.jpg",
+   "case": "empty",
+   "found": [
+    [
+     "person",
+     0.488
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/empty/Trade_Winds_Beach_Hotels_Juno_Beach_Florida_on_Highway_No._1_a44d4d84.jpg",
+   "case": "empty",
+   "found": [
+    [
+     "cow",
+     0.601
+    ],
+    [
+     "cow",
+     0.449
+    ],
+    [
+     "cow",
+     0.404
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/empty/Vegetable_Garden_22e8eb83.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/raised_bed_vegetable_garden_85758e74.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/Our_Vegetable_Garden_Producing_6583d184.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/Vegetable_Garden_Growing_6bebddf3.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/vegetable_garden_fdbd73c1.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/the_vegetable_garden_2ab3b687.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/vegetable_garden_detail_91e6de8e.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/Vegetable_Garden_2_89495843.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/Vegetable_garden_6c32488c.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/Accidental_Unintended_Vegetable_Garden_fbdb84a1.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/Kew_Gardens_vegetable_gardens_6d9c9539.jpg",
+   "case": "empty",
+   "found": [
+    [
+     "person",
+     0.778
+    ],
+    [
+     "person",
+     0.749
+    ],
+    [
+     "person",
+     0.663
+    ],
+    [
+     "person",
+     0.657
+    ],
+    [
+     "person",
+     0.592
+    ],
+    [
+     "person",
+     0.529
+    ],
+    [
+     "person",
+     0.522
+    ],
+    [
+     "person",
+     0.506
+    ],
+    [
+     "person",
+     0.487
+    ],
+    [
+     "person",
+     0.437
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/empty/Kew_Gardens_vegetable_gardens_263bd36f.jpg",
+   "case": "empty",
+   "found": [
+    [
+     "person",
+     0.781
+    ],
+    [
+     "person",
+     0.732
+    ],
+    [
+     "person",
+     0.579
+    ],
+    [
+     "person",
+     0.56
+    ],
+    [
+     "person",
+     0.515
+    ],
+    [
+     "person",
+     0.514
+    ],
+    [
+     "person",
+     0.496
+    ],
+    [
+     "person",
+     0.488
+    ],
+    [
+     "person",
+     0.478
+    ],
+    [
+     "person",
+     0.455
+    ],
+    [
+     "person",
+     0.433
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/empty/White_House_Vegetable_Garden_04ecfb1a.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/Kew_Gardens_vegetable_gardens_6a96504a.jpg",
+   "case": "empty",
+   "found": [
+    [
+     "person",
+     0.793
+    ],
+    [
+     "person",
+     0.625
+    ],
+    [
+     "person",
+     0.533
+    ],
+    [
+     "person",
+     0.489
+    ],
+    [
+     "person",
+     0.481
+    ],
+    [
+     "person",
+     0.478
+    ],
+    [
+     "person",
+     0.434
+    ],
+    [
+     "person",
+     0.525
+    ],
+    [
+     "person",
+     0.425
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/empty/Kew_Gardens_vegetable_gardens_7109553a.jpg",
+   "case": "empty",
+   "found": [
+    [
+     "person",
+     0.763
+    ],
+    [
+     "person",
+     0.623
+    ],
+    [
+     "person",
+     0.613
+    ],
+    [
+     "person",
+     0.602
+    ],
+    [
+     "person",
+     0.599
+    ],
+    [
+     "person",
+     0.554
+    ],
+    [
+     "person",
+     0.545
+    ],
+    [
+     "person",
+     0.545
+    ],
+    [
+     "person",
+     0.543
+    ],
+    [
+     "person",
+     0.539
+    ],
+    [
+     "person",
+     0.449
+    ]
+   ]
+  },
+  {
+   "file": "candidates/image/empty/Vegetable_Garden_2_13c56612.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/Orto_-_Vegetable_Garden_e7cef5de.jpg",
+   "case": "empty",
+   "found": [],
+   "accepted_as": "empty"
+  },
+  {
+   "file": "candidates/image/empty/Family_Vegetable_Gardens_351bd910.jpg",
+   "case": "empty",
+   "found": [
+    [
+     "monkey",
+     0.347
+    ],
+    [
+     "monkey",
+     0.171
+    ],
+    [
+     "person",
+     0.903
+    ]
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "id": "monkey_01",
+   "case": "monkey",
+   "checked_frames": 52,
+   "good_share": 0.962
+  },
+  {
+   "id": "monkey_02",
+   "case": "monkey",
+   "checked_frames": 37,
+   "good_share": 0.865
+  },
+  {
+   "file": "candidates/video/monkey/Berlin_zoologisk_hage_2026-04-07_mov02.webm",
+   "case": "monkey",
+   "best_share": 0.12
+  },
+  {
+   "id": "monkey_03",
+   "case": "monkey",
+   "checked_frames": 64,
+   "good_share": 0.859
+  },
+  {
+   "id": "monkey_05",
+   "case": "monkey",
+   "checked_frames": 72,
+   "good_share": 0.958
+  },
+  {
+   "id": "monkey_group_animated_1",
+   "case": "monkey_group",
+   "checked_frames": 63,
+   "good_share": 1.0
+  },
+  {
+   "id": "bird_animated_1",
+   "case": "bird",
+   "checked_frames": 63,
+   "good_share": 1.0
+  },
+  {
+   "id": "person_animated_1",
+   "case": "person",
+   "checked_frames": 63,
+   "good_share": 1.0
+  },
+  {
+   "id": "sheep_animated_1",
+   "case": "sheep",
+   "checked_frames": 63,
+   "good_share": 1.0
+  },
+  {
+   "id": "cow_animated_1",
+   "case": "cow",
+   "checked_frames": 63,
+   "good_share": 1.0
+  },
+  {
+   "id": "horse_animated_1",
+   "case": "horse",
+   "checked_frames": 63,
+   "good_share": 1.0
+  },
+  {
+   "id": "dog_animated_1",
+   "case": "dog",
+   "checked_frames": 63,
+   "good_share": 1.0
+  },
+  {
+   "id": "story_monkeys_leave_and_return",
+   "case": "story",
+   "checked_frames": 175,
+   "good_share": 1.0
+  }
+ ]
+}

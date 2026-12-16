@@ -32,7 +32,8 @@ BABOON_WEIGHTS = "best.pt"       # نموذج البابون المدرَّب (�
 GENERAL_WEIGHTS = "yolov8n.pt"   # النموذج الأصلي: طيور + إنسان + ماشية
 
 CONF_BABOON = 0.12               # أقل ثقة لقبول كشف البابون
-CONF_GENERAL = 0.40              # أقل ثقة للطيور والإنسان والماشية
+CONF_GENERAL = 0.40              # أقل ثقة للإنسان والماشية
+CONF_BIRD = 0.30                 # أقل ثقة للطيور (قرار 2026-12-15، يُقاس لاحقاً)
 
 FOV_H, FOV_V = 60.0, 40.0        # زاوية رؤية الكاميرا التقريبية (درجات)
 TURRET_SPEED = 0.40              # سرعة دوران الرشاش الافتراضي (0 بطيء .. 1 فوري)
@@ -43,6 +44,8 @@ COOLDOWN_SECONDS = 2.0            # انتظار بعد انتهاء أو إلغ
 CONFIRM_FRAMES = 3                # نفس الهدف في ثلاثة إطارات متتالية
 TARGET_MATCH_IOU = 0.25
 DUPLICATE_IOU = 0.65
+MAX_SPRAYERS = 4                  # simulated sprayers (one per baboon), all working as one group
+SAME_ANIMAL_IOU = 0.55            # a new box overlapping a tracked box this much is the same animal
 
 # فئات COCO في النموذج الأصلي
 PERSON = 0
@@ -50,6 +53,9 @@ BIRD = 14
 LIVESTOCK = {16: "dog", 17: "horse", 18: "sheep", 19: "cow"}
 GENERAL_CLASSES = [PERSON, BIRD, *LIVESTOCK.keys()]
 GENERAL_LABELS = ("person", "bird", *LIVESTOCK.values())
+LIVESTOCK_LABELS = (*LIVESTOCK.values(), "camel", "donkey")
+ROUND2_WEIGHTS = Path(__file__).resolve().parent / "training" / "overnight_round2" / "training" / "weights" / "best.pt"
+STOCK_WEIGHTS = Path(__file__).resolve().parent / "training" / "overnight_20261216" / "assets" / "yolo26s.pt"
 PRIMATE_LABELS = ("baboon", "monkey")
 YOLOE_LABELS = (*GENERAL_LABELS, *PRIMATE_LABELS)
 YOLOE_WEIGHTS = Path(__file__).resolve().parent / "weights" / "yoloe-26s-seg.pt"
@@ -75,7 +81,9 @@ STATUS_DISPLAY = {
     "ultrasonic": ("ULTRASONIC WAVES (simulated)", ORANGE),
     "sound": ("SCARE SOUND (quiet test)", ORANGE),
     "light": ("ANNOYING LIGHT (simulated)", ORANGE),
-    "report": ("REPORT SENT (simulated)", RED),
+    "report": ("ALERT: BABOONS NOT LEAVING (test only)", RED),
+    "returned": ("BABOONS RETURNED: ALL DETERRENTS", RED),
+    "away": ("BABOONS DRIVEN AWAY (test only)", GREEN),
     "confirming": ("CONFIRMING TARGET...", YELLOW),
     "birds": ("RECOGNIZED: BIRD", YELLOW),
     "searching": ("SEARCHING", WHITE),
@@ -86,7 +94,7 @@ ACTION_BANNERS = {
     "ultrasonic": "ULTRASONIC WAVES (simulated)",
     "sound": "SCARE SOUND (quiet test, M = mute)",
     "light": "ANNOYING LIGHT (simulated)",
-    "report": "REPORT TO AUTHORITIES (simulated, not sent)",
+    "report": "ALERT: BABOONS NOT LEAVING (test only; may be sent to the authorities later)",
 }
 
 
@@ -118,7 +126,56 @@ def detect(model, frame, conf, classes=None, imgsz=640):
     ]
 
 
+def general_threshold(label):
+    """Birds use their own lower threshold; people and livestock keep CONF_GENERAL."""
+    return CONF_BIRD if label == "bird" else CONF_GENERAL
+
+
+def keep_general(detections):
+    return [d for d in detections if d[6] in GENERAL_LABELS and d[4] >= general_threshold(d[6])]
+
+
+def merge_with_round2(general, primates, trained_general):
+    """Combine a general detector's boxes with Round 2: Round 2 supplies primates and any extra person
+    not already boxed (IoU >= 0.50); a weak monkey box on a clearly stronger bird box is dropped."""
+    people = [d for d in general if d[6] == "person"]
+    extra_people = [d for d in trained_general if d[6] == "person"
+                    and not any(box_iou(d[:4], other[:4]) >= 0.50 for other in people)]
+    strong_birds = [d for d in general if d[6] == "bird" and d[4] >= 0.55]
+    primates = [d for d in primates if d[4] > 0.40
+                or not any(bird[4] - d[4] >= 0.15 and box_iou(d[:4], bird[:4]) >= 0.65
+                           for bird in strong_birds)]
+    return primates, general + extra_people
+
+
 def load_detector(backend, yoloe_image_size=YOLOE_IMAGE_SIZE):
+    if backend == "hybrid":
+        predict_yoloe, _ = load_detector("yoloe", yoloe_image_size)
+        predict_round2, _ = load_detector("round2")
+
+        def predict(frame):
+            _, general = predict_yoloe(frame)
+            primates, trained_general = predict_round2(frame)
+            return merge_with_round2(general, primates, trained_general)
+
+        return predict, "YOLOE + Round 2"
+
+    if backend == "stock_round2":
+        # Owner request 2026-12-16: YOLO26s pretrained on COCO (not fine-tuned by us) supplies person, bird
+        # and farm animals; YOLO Round 2 supplies primates. Same merge rule as the YOLOE hybrid.
+        if not STOCK_WEIGHTS.is_file():
+            raise FileNotFoundError(f"YOLO26s COCO weights are missing: {STOCK_WEIGHTS}")
+        stock_model = YOLO(str(STOCK_WEIGHTS))
+        predict_round2, _ = load_detector("round2")
+
+        def predict(frame):
+            detections = detect(stock_model, frame, min(CONF_GENERAL, CONF_BIRD), classes=GENERAL_CLASSES, imgsz=640)
+            general = keep_general(detections)
+            primates, trained_general = predict_round2(frame)
+            return merge_with_round2(general, primates, trained_general)
+
+        return predict, "YOLO26s (COCO) + Round 2"
+
     if backend == "yoloe":
         from ultralytics import YOLOE
 
@@ -135,12 +192,25 @@ def load_detector(backend, yoloe_image_size=YOLOE_IMAGE_SIZE):
             os.chdir(original_dir)
 
         def predict(frame):
-            detections = detect(model, frame, min(CONF_BABOON, CONF_GENERAL), imgsz=yoloe_image_size)
+            detections = detect(model, frame, min(CONF_BABOON, CONF_GENERAL, CONF_BIRD), imgsz=yoloe_image_size)
             primates = [d for d in detections if d[6] in PRIMATE_LABELS and d[4] >= CONF_BABOON]
-            general = [d for d in detections if d[6] in GENERAL_LABELS and d[4] >= CONF_GENERAL]
-            return primates, general
+            return primates, keep_general(detections)
 
         return predict, "YOLOE-26s (experimental)"
+
+    if backend == "round2":
+        if not ROUND2_WEIGHTS.is_file():
+            raise FileNotFoundError(f"YOLO Round 2 weights are missing: {ROUND2_WEIGHTS}")
+        model = YOLO(str(ROUND2_WEIGHTS))
+
+        def predict(frame):
+            detections = detect(model, frame, min(CONF_BABOON, CONF_GENERAL, CONF_BIRD), imgsz=640)
+            primates = [d for d in detections if d[6] in PRIMATE_LABELS and d[4] >= CONF_BABOON]
+            general = [d for d in detections if d[6] in ("person", "bird", *LIVESTOCK_LABELS)
+                       and d[4] >= general_threshold(d[6])]
+            return primates, general
+
+        return predict, "YOLO Round 2"
 
     if backend == "world_pair":
         if not all(path.is_file() for path in (WORLD_WEIGHTS, COCO_WEIGHTS, WORLD_ENCODER)):
@@ -153,8 +223,8 @@ def load_detector(backend, yoloe_image_size=YOLOE_IMAGE_SIZE):
 
     def predict(frame):
         primates = detect(baboon_model, frame, CONF_BABOON)
-        general = detect(general_model, frame, CONF_GENERAL, GENERAL_CLASSES)
-        return [d for d in primates if d[6] in PRIMATE_LABELS], general
+        general = detect(general_model, frame, min(CONF_GENERAL, CONF_BIRD), GENERAL_CLASSES)
+        return [d for d in primates if d[6] in PRIMATE_LABELS], keep_general(general)
 
     return predict, mode
 
@@ -181,25 +251,55 @@ def box_center(box):
     return np.array([(box[0] + box[2]) / 2, (box[1] + box[3]) / 2])
 
 
-class SprayerSimulation:
-    def __init__(self, width, height, ladder=None):
-        # ladder=None keeps the plain behaviour (water as soon as the target is locked).
-        # The apps pass a DeterrenceLadder through new_simulation().
-        self.ladder = ladder
-        self.rest = np.array([width / 2, height / 2])
-        self.aim = self.rest.copy()
+class Turret:
+    """One simulated sprayer: its own crosshair, target, confirmation, lock and spray timing."""
+
+    def __init__(self, rest):
+        self.aim = rest.copy()
         self.target = None
         self.confirm_count = 0
         self.lock_count = 0
         self.spray_until = 0.0
         self.next_spray = 0.0
-        self.sprays = 0
 
     def cancel_spray(self, now):
         if now < self.spray_until:
             self.next_spray = now + COOLDOWN_SECONDS
         self.spray_until = 0.0
         self.lock_count = 0
+
+    def release(self, now):
+        self.cancel_spray(now)
+        self.target = None
+        self.confirm_count = 0
+
+    @property
+    def confirmed(self):
+        return self.target is not None and self.confirm_count >= CONFIRM_FRAMES
+
+
+class SprayerSimulation:
+    """Baboons in view are one group: up to MAX_SPRAYERS turrets share one deterrence ladder."""
+
+    def __init__(self, width, height, ladder=None):
+        # ladder=None keeps the plain behaviour (water as soon as the target is locked).
+        # The apps pass a DeterrenceLadder through new_simulation().
+        self.ladder = ladder
+        self.rest = np.array([width / 2, height / 2])
+        self.turrets = [Turret(self.rest)]    # the first turret is always there (one baboon = a group of one)
+        self.sprays = 0                       # every single spray; the ladder counts rounds instead
+
+    # The first turret answers for the old single-target names (HUD, benchmark, older tests).
+    target = property(lambda self: self.turrets[0].target)
+    aim = property(lambda self: self.turrets[0].aim)
+    confirm_count = property(lambda self: self.turrets[0].confirm_count)
+    lock_count = property(lambda self: self.turrets[0].lock_count)
+    next_spray = property(lambda self: self.turrets[0].next_spray)
+    spray_until = property(lambda self: self.turrets[0].spray_until)
+
+    def cancel_spray(self, now):
+        for turret in self.turrets:
+            turret.cancel_spray(now)
 
     @property
     def actions(self):
@@ -209,42 +309,88 @@ class SprayerSimulation:
     def stage(self):
         return self.ladder.stage if self.ladder else None
 
+    @property
+    def notice(self):
+        return self.ladder.notice if self.ladder else ""
+
+    @property
+    def fast(self):
+        return bool(self.ladder and self.ladder.fast)
+
+    def _free_turret(self, det):
+        idle = [t for t in self.turrets if t.target is None]
+        if idle:
+            center = box_center(det)
+            return min(idle, key=lambda t: float(np.linalg.norm(t.aim - center)))
+        if len(self.turrets) < MAX_SPRAYERS:
+            self.turrets.append(Turret(self.rest))
+            return self.turrets[-1]
+        return None
+
+    def _assign(self, primates, now):
+        """Each turret keeps the detection that overlaps its target most; new ones take free turrets."""
+        active = [t for t in self.turrets if t.target is not None]
+        pairs = sorted(
+            ((box_iou(t.target, d), i, j) for i, t in enumerate(active) for j, d in enumerate(primates)
+             if box_iou(t.target, d) >= TARGET_MATCH_IOU),
+            reverse=True,
+        )
+        used_turrets, used_dets = set(), set()
+        for _, i, j in pairs:
+            if i in used_turrets or j in used_dets:
+                continue
+            used_turrets.add(i)
+            used_dets.add(j)
+            active[i].target = primates[j]
+            active[i].confirm_count += 1
+        for i, turret in enumerate(active):
+            if i not in used_turrets:
+                turret.release(now)
+        taken = [primates[j] for j in used_dets]
+        for j in sorted((j for j in range(len(primates)) if j not in used_dets), key=lambda j: -box_area(primates[j])):
+            det = primates[j]
+            if any(box_iou(det, other) >= SAME_ANIMAL_IOU for other in taken):
+                continue            # a second box on the same animal
+            turret = self._free_turret(det)
+            if turret is None:
+                break               # more baboons than sprayers: the extra ones only get sound and light
+            turret.release(now)
+            turret.target, turret.confirm_count = det, 1
+            taken.append(det)
+
     def update(self, primates, blockers, now, birds=()):
-        matches = [d for d in primates if self.target is not None and box_iou(self.target, d) >= TARGET_MATCH_IOU]
-        same_target = not blockers and len(matches) == 1
-        if same_target:
-            self.target = matches[0]
-            self.confirm_count += 1
+        if blockers:
+            for turret in self.turrets:
+                turret.release(now)
         else:
-            self.cancel_spray(now)
-            self.target = None if blockers or len(matches) > 1 else max(primates, key=box_area, default=None)
-            self.confirm_count = int(self.target is not None)
+            self._assign(primates, now)
 
         water_ok = True
         if self.ladder is not None:
-            confirmed = self.target is not None and self.confirm_count >= CONFIRM_FRAMES
-            self.ladder.update(now, confirmed and not blockers, bool(birds), bool(blockers))
+            confirmed = not blockers and any(t.confirmed for t in self.turrets)
+            self.ladder.update(now, confirmed, bool(birds), bool(blockers))
             water_ok = self.ladder.water_allowed
 
-        if blockers:
-            self.aim += (box_center(max(blockers, key=box_area)) - self.aim) * TURRET_SPEED
-        elif self.confirm_count < CONFIRM_FRAMES:
-            self.aim += (self.rest - self.aim) * 0.05
-        else:
-            center = box_center(self.target)
-            self.aim += (center - self.aim) * TURRET_SPEED
-            if np.linalg.norm(center - self.aim) >= LOCK_RADIUS:
-                self.cancel_spray(now)
-            elif now >= self.next_spray and water_ok:
-                self.lock_count += 1
-                if self.lock_count >= LOCK_FRAMES:
-                    self.spray_until = now + SPRAY_SECONDS
-                    self.next_spray = self.spray_until + COOLDOWN_SECONDS
-                    self.sprays += 1
-                    if self.ladder is not None:
-                        self.ladder.sprays += 1
-                    self.lock_count = 0
-        return now < self.spray_until
+        for turret in self.turrets:
+            if blockers:
+                turret.aim += (box_center(max(blockers, key=box_area)) - turret.aim) * TURRET_SPEED
+            elif not turret.confirmed:
+                turret.aim += (self.rest - turret.aim) * 0.05
+            else:
+                center = box_center(turret.target)
+                turret.aim += (center - turret.aim) * TURRET_SPEED
+                if np.linalg.norm(center - turret.aim) >= LOCK_RADIUS:
+                    turret.cancel_spray(now)
+                elif now >= turret.next_spray and water_ok:
+                    turret.lock_count += 1
+                    if turret.lock_count >= LOCK_FRAMES:
+                        if self.ladder is not None and not any(now < o.spray_until for o in self.turrets):
+                            self.ladder.sprays += 1     # a new spray round of the group
+                        turret.spray_until = now + SPRAY_SECONDS
+                        turret.next_spray = turret.spray_until + COOLDOWN_SECONDS
+                        self.sprays += 1
+                        turret.lock_count = 0
+        return any(now < t.spray_until for t in self.turrets)
 
 
 def new_simulation(width, height):
@@ -306,6 +452,23 @@ def draw_deterrents(img, actions, now):
         cv2.putText(img, text, (10, y), cv2.FONT_HERSHEY_SIMPLEX, 0.55, ORANGE, 1)
 
 
+def countdown_text(seconds):
+    seconds = int(seconds + 0.999)
+    return f"{seconds // 60}:{seconds % 60:02d}"
+
+
+def draw_away_notice(img, seconds_left):
+    """Top-center message after the group was driven away, with the return-window countdown."""
+    width = img.shape[1]
+    lines = ["BABOONS DRIVEN AWAY (test only; may be sent to the authorities later)",
+             f"RETURN WINDOW {countdown_text(seconds_left)}  -  a return gets all deterrents at once"]
+    for i, text in enumerate(lines):
+        (tw, th), _ = cv2.getTextSize(text, cv2.FONT_HERSHEY_SIMPLEX, 0.6, 2)
+        x, y = max(6, (width - tw) // 2), 30 + i * 30
+        cv2.rectangle(img, (x - 8, y - th - 8), (x + tw + 8, y + 8), (0, 0, 0), -1)
+        cv2.putText(img, text, (x, y), cv2.FONT_HERSHEY_SIMPLEX, 0.6, GREEN if i == 0 else WHITE, 2)
+
+
 # The desktop and the diagnostic window share detection, drawing and the simulation.
 @dataclass(frozen=True)
 class FrameResult:
@@ -316,6 +479,9 @@ class FrameResult:
     pan: float = 0.0
     tilt: float = 0.0
     actions: tuple = ()      # deterrents active now: ultrasonic, sound, light, water, report
+    sprayers: int = 0        # baboons with a confirmed sprayer now (group size, at most MAX_SPRAYERS)
+    notice: str = ""         # "driven_away" while the return window is open
+    window_left: float = 0.0 # seconds left in the return window (countdown)
 
 
 def fit_still_image(image, size=(1280, 720), scale=1.0):
@@ -337,8 +503,10 @@ def analyze_frame(frame, predict, simulation=None, now=0.0):
     primates = unique_primates(primates)
     people = [d for d in general if d[6] == "person"]
     birds = [d for d in general if d[6] == "bird"]
-    livestock = [d for d in general if d[6] in LIVESTOCK.values()]
-    blockers = people + livestock
+    livestock = [d for d in general if d[6] in LIVESTOCK_LABELS]
+    # Owner decision 2026-12-16 (F6): a baboon in view keeps every deterrent even when a farm-animal
+    # label appears next to it (or on it: a wrong label). Only a person still stops everything.
+    blockers = people + ([] if primates else livestock)
 
     for group, color in ((primates, RED), (birds, YELLOW), (people, GREEN), (livestock, CYAN)):
         for det in group:
@@ -349,48 +517,65 @@ def analyze_frame(frame, predict, simulation=None, now=0.0):
         return FrameResult("photo", detections)
 
     spraying = simulation.update(primates, blockers, now, birds)
-    target, aim = simulation.target, simulation.aim
-    confirmed = simulation.confirm_count >= CONFIRM_FRAMES
+    turrets = simulation.turrets
+    confirmed_turrets = [t for t in turrets if t.confirmed]
+    primary = confirmed_turrets[0] if confirmed_turrets else turrets[0]
+    confirmed = bool(confirmed_turrets)
     if people:
         status = "safety"            # the safety-stop wording is only for people
-    elif livestock:
-        status = "animal"            # farm animals: the name only, no deterrent
+    elif livestock and not primates:
+        status = "animal"            # farm animals alone: the name only, no deterrent
     elif spraying:
         status = "spray"
-    elif confirmed and now < simulation.next_spray:
+    elif confirmed and all(now < t.next_spray for t in confirmed_turrets):
         status = "cooldown"
     elif confirmed and simulation.stage in ("ultrasonic", "sound", "light", "report"):
         status = simulation.stage
+    elif confirmed and simulation.fast:
+        status = "returned"
     elif confirmed:
         status = "tracking"
-    elif target is not None:
+    elif any(t.target is not None for t in turrets):
         status = "confirming"
     elif birds:
         status = "birds"
+    elif simulation.notice:
+        status = "away"
     else:
         status = "searching"
 
     height, width = frame.shape[:2]
-    if confirmed:
-        center = tuple(map(int, box_center(target)))
-        cv2.line(frame, tuple(map(int, aim)), center, ORANGE, 1)
-    if spraying:
-        draw_spray(frame, (width // 2, height - 5), aim, now)
-    cross_color = RED if spraying else ORANGE if confirmed else WHITE
-    draw_crosshair(frame, aim, cross_color, 3 if spraying else 2)
-
-    if simulation.lock_count > 0:
-        fraction = simulation.lock_count / LOCK_FRAMES
-        x, y = int(aim[0]) - 30, int(aim[1]) + 48
-        cv2.rectangle(frame, (x, y), (x + 60, y + 8), WHITE, 1)
-        cv2.rectangle(frame, (x, y), (x + int(60 * fraction), y + 8), RED, -1)
+    shown = [(i, t) for i, t in enumerate(turrets) if t.target is not None or i == 0]
+    several = sum(t.target is not None for t in turrets) >= 2
+    for i, turret in shown:
+        is_spraying = now < turret.spray_until
+        if turret.confirmed:
+            cv2.line(frame, tuple(map(int, turret.aim)), tuple(map(int, box_center(turret.target))), ORANGE, 1)
+        if is_spraying:
+            nozzle_x = width * (i + 1) // (MAX_SPRAYERS + 1) if several else width // 2
+            draw_spray(frame, (nozzle_x, height - 5), turret.aim, now)
+        cross_color = RED if is_spraying else ORANGE if turret.confirmed else WHITE
+        draw_crosshair(frame, turret.aim, cross_color, 3 if is_spraying else 2)
+        if several:
+            cv2.putText(frame, str(i + 1), (int(turret.aim[0]) + 30, int(turret.aim[1]) - 30),
+                        cv2.FONT_HERSHEY_SIMPLEX, 0.8, cross_color, 2)
+        if turret.lock_count > 0:
+            fraction = turret.lock_count / LOCK_FRAMES
+            x, y = int(turret.aim[0]) - 30, int(turret.aim[1]) + 48
+            cv2.rectangle(frame, (x, y), (x + 60, y + 8), WHITE, 1)
+            cv2.rectangle(frame, (x, y), (x + int(60 * fraction), y + 8), RED, -1)
 
     actions = tuple(simulation.actions) + (("water",) if spraying else ())
     draw_deterrents(frame, actions, now)
+    window_left = simulation.ladder.window_left(now) if simulation.ladder else 0.0
+    if simulation.notice:
+        draw_away_notice(frame, window_left)
 
+    aim = primary.aim
     pan = (aim[0] - width / 2) / width * FOV_H
     tilt = -(aim[1] - height / 2) / height * FOV_V
-    return FrameResult(status, detections, spraying, simulation.sprays, pan, tilt, actions)
+    return FrameResult(status, detections, spraying, simulation.sprays, pan, tilt, actions, len(confirmed_turrets),
+                       simulation.notice, window_left)
 
 
 # ========================= الحلقة الرئيسية =========================
@@ -420,7 +605,7 @@ def run_video(cap, source, predict, mode, sound=None):
             print(f"[{time.strftime('%H:%M:%S')}] رش افتراضي رقم {result.sprays}")
         status, color = STATUS_DISPLAY[result.status]
         if result.status == "animal":
-            names = sorted({d[6] for d in result.detections if d[6] in LIVESTOCK.values()})
+            names = sorted({d[6] for d in result.detections if d[6] in LIVESTOCK_LABELS})
             status = f"RECOGNIZED: {', '.join(names).upper()}"
         if sound is not None:
             sound.sync(result.actions)
@@ -434,7 +619,7 @@ def run_video(cap, source, predict, mode, sound=None):
             f"Model: {mode}",
             f"PAN {result.pan:+6.1f} deg   TILT {result.tilt:+6.1f} deg",
             f"Primates {primates}  Birds {birds}  People {people}",
-            f"Sprays {result.sprays}   FPS {fps:4.1f}",
+            f"Sprays {result.sprays}  Sprayers {result.sprayers}  FPS {fps:4.1f}",
         ], status, color)
 
         cv2.imshow("SmartFazzaa - Live", frame)

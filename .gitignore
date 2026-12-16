@@ -15,3 +15,18 @@ yolo11*.pt
 # A trained model of our own is meant to be kept: best.pt is NOT ignored.
 
 # Local tool settings (may hold personal paths)
+.claude/
+.codex/
+
+# Local desktop-app settings (panel width, hidden models)
+ui_settings.json
+
+# Demo library media (downloaded, large); the tools stay tracked
+demo_library/*
+!demo_library/tools/
+!demo_library/library.json
+!demo_library/library_validation.json
+
+# Version 2 default-model weights (20 MB, under the 100 MB limit)
+!training/overnight_round2/training/weights/
+!training/overnight_round2/training/weights/best.pt
